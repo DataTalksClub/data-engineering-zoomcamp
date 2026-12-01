@@ -1,0 +1,42 @@
+services:
+  pgdatabase:
+    image: postgres:18
+    environment:
+      POSTGRES_USER: dez
+      POSTGRES_PASSWORD: dez
+      POSTGRES_DB: airports
+    volumes:
+      - airports_postgres_data:/var/lib/postgresql
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U dez -d airports"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  pgadmin:
+    image: dpage/pgadmin4
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@admin.com
+      PGADMIN_DEFAULT_PASSWORD: root
+    volumes:
+      - pgadmin_data:/var/lib/pgadmin
+    ports:
+      - "8085:80"
+
+  ingest:
+    build:
+      context: ..
+      dockerfile: defi/Dockerfile
+    image: ingest_data_defi:latest
+    network_mode: host
+    environment:
+      PGHOST: 127.0.0.1
+    depends_on:
+      pgdatabase:
+        condition: service_healthy
+
+volumes:
+  airports_postgres_data:
+  pgadmin_data:

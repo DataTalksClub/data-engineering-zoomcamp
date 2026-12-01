@@ -1,0 +1,4 @@
+logs/
+data/
+.env
+config/airflow.cfg
