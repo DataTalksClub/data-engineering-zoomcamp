@@ -3,7 +3,7 @@ content_id: 8f63b8f6-6e36-42bf-bfcb-b855707a33fc
 slug: hw01
 title: "Module 1 Homework: Docker & SQL [DRAFT]"
 instructions_path: homework.md
-due_at: "2027-01-18T21:59:00Z"
+due_at: "2027-01-25T23:00:00Z"
 initial_state: closed
 form:
   homework_url: true

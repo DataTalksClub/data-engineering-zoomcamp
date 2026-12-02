@@ -63,7 +63,7 @@ There are two ways to follow the course: live and self-paced.
 
 | | Live Cohort | Self-Paced |
 |-|-|-|
-| Start | January 2027 | Anytime |
+| Start | Monday, 18 January 2027 | Anytime |
 | Lectures | Pre-recorded | Pre-recorded |
 | Homework | Graded | Available but not scored |
 | Leaderboard | ✅ Yes | ❌ No |

@@ -3,7 +3,7 @@ content_id: 4f639376-4a83-440c-9714-b340cb6c69cd
 slug: hw04
 title: "Module 4 Homework: Analytics Engineering with dbt [DRAFT]"
 instructions_path: homework.md
-due_at: "2027-02-08T21:59:00Z"
+due_at: "2027-02-15T23:00:00Z"
 initial_state: closed
 form:
   homework_url: true

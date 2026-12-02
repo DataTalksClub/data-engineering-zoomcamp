@@ -10,8 +10,8 @@ inside `cohorts/2027/`.** This is recorded once, machine-readably, at the
 root: `course.yaml:current_cohort` names it, and `course.yaml:cohorts` lists
 every cohort and where its content actually lives. Note that 2027 is
 currently unpublished (`published: false` in `cohorts/2027/cohort.yaml`) with
-placeholder dates and `[DRAFT]` homework — the schema migration carried that
-draft state forward as-is; it did not finalize it.
+`[DRAFT]` homework. The cohort start date is confirmed as Monday, 18 January 2027,
+and the homework and project deadlines follow from it (Monday 23:00 UTC).
 
 ## Layout
 

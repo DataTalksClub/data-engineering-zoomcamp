@@ -4,8 +4,8 @@ identifier: "2027"
 course: de-zoomcamp
 delivery: live
 published: false
-start_date: "2027-01-11"
-end_date: "2027-04-05"
+start_date: "2027-01-18"
+end_date: "2027-04-12"
 curriculum: current
 homework:
   - module: 01-docker-terraform
@@ -28,14 +28,14 @@ projects:
   - slug: project-attempt-1
     title: "Project Attempt 1"
     description: cohorts/2027/project.md
-    submission_due: "2027-03-15T23:59:59Z"
-    review_due: "2027-03-22T23:59:59Z"
+    submission_due: "2027-03-22T23:00:00Z"
+    review_due: "2027-03-29T23:00:00Z"
     peers: 3
     criteria_set: de-zoomcamp-project
   - slug: project-attempt-2
     title: "Project Attempt 2"
     description: cohorts/2027/project.md
-    submission_due: "2027-03-29T23:59:59Z"
-    review_due: "2027-04-05T23:59:59Z"
+    submission_due: "2027-04-05T23:00:00Z"
+    review_due: "2027-04-12T23:00:00Z"
     peers: 3
     criteria_set: de-zoomcamp-project

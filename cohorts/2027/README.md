@@ -1,9 +1,11 @@
 # Data Engineering Zoomcamp 2027 Cohort
 
 > [!NOTE]
-> This cohort is a draft. It carries the 2026 material converted to the unified
-> curriculum layout. Dates, homework questions and deadlines are placeholders until
-> the schedule is confirmed.
+> The cohort starts on Monday, 18 January 2027, with a launch stream at 17:00
+> Europe/Berlin. Homework instructions and questions are still drafts and are
+> finalized module by module as the cohort progresses.
+
+* [Register](https://courses.datatalks.club/register/de-zoomcamp/)
 
 * [FAQ](https://datatalks.club/faq/data-engineering-zoomcamp.html)
 * [Course Playlist](https://www.youtube.com/playlist?list=PL3MmuxUbc_hJed7dXYoJw8DoCuVHhGEQb)

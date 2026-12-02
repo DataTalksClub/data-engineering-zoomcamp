@@ -3,7 +3,7 @@ content_id: 2d831e97-08a0-4b8e-998a-f2e8fdee6565
 slug: hw03
 title: "Module 3 Homework: Data Warehousing & BigQuery [DRAFT]"
 instructions_path: homework.md
-due_at: "2027-02-01T21:59:00Z"
+due_at: "2027-02-08T23:00:00Z"
 initial_state: closed
 form:
   homework_url: true
