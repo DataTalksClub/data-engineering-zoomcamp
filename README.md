@@ -81,6 +81,8 @@ Self-paced steps:
 
 See the [2027 cohort page](cohorts/2027/) for homework and project links.
 
+[View the 2027 course diagram](images/architecture/data-engineering-zoomcamp-2027-course-plan.png).
+
 ### [Module 1: Containerization and Infrastructure as Code](01-docker-terraform/)
 
 - Introduction to GCP
