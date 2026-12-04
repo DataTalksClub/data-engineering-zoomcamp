@@ -25,14 +25,11 @@ https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page
 
 ## Loading the data
 
-You can use the following scripts to load the data into your GCS bucket:
-
-- Python script: [load_yellow_taxi_data.py](./load_yellow_taxi_data.py)
-- Jupyter notebook with DLT: [DLT_upload_to_GCP.ipynb](./DLT_upload_to_GCP.ipynb)
+Use the [Python upload script](../../../2026/03-data-warehouse/load_yellow_taxi_data.py) to load the data into your GCS bucket.
 
 You will need to generate a Service Account with GCS Admin privileges or be authenticated with the Google SDK, and update the bucket name in the script.
 
-If you are using orchestration tools such as Kestra, Mage, Airflow, or Prefect, do not load the data into BigQuery using the orchestrator.
+Load the data into Google Cloud Storage first. Create the BigQuery tables as described below.
 
 Make sure that all 6 files show in your GCS bucket before beginning.
 
@@ -127,7 +124,7 @@ No Points: Write a `SELECT count(*)` query FROM the materialized table you creat
 
 ## Submitting the solutions
 
-Form for submitting: https://courses.datatalks.club/de-zoomcamp-2026/homework/hw3
+The submission form will open on the [course platform](https://courses.datatalks.club/) when the 2027 homework is released.
 
 ## Learning in Public
 

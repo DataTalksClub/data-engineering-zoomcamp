@@ -1,7 +1,3 @@
-<p align="center">
-  <img width="100%" src="/images/architecture/arch_v5_workshops.png" alt="Data Engineering Zoomcamp Overview">
-</p>
-
 <h1 align="center">
     Data Engineering Zoomcamp: A Free 9-Week Course on Data Engineering Fundamentals
 </h1>
@@ -81,7 +77,9 @@ Self-paced steps:
 2. Ask questions and share progress in [Slack](https://datatalks.club/slack.html)
 3. Do the homework (self-checked) and build a project for your portfolio
 
-## Syllabus
+## 2027 Syllabus
+
+See the [2027 cohort page](cohorts/2027/) for homework and project links.
 
 ### [Module 1: Containerization and Infrastructure as Code](01-docker-terraform/)
 
@@ -94,14 +92,8 @@ Self-paced steps:
 ### [Module 2: Workflow Orchestration](02-workflow-orchestration/)
 
 - Data Lakes and Workflow Orchestration
-- Workflow orchestration with Kestra
-- Homework
-
-### [Workshop 1: Data Ingestion](cohorts/2026/workshops/dlt.md)
-
-- API reading and pipeline scalability
-- Data normalization and incremental loading
-- Homework
+- Scheduling, backfills, and monitoring
+- Build a data pipeline with an orchestrator of your choice
 
 ### [Module 3: Data Warehousing](03-data-warehouse/)
 
@@ -115,11 +107,12 @@ Self-paced steps:
 - dbt (data build tool) with DuckDB & BigQuery
 - Testing, documentation, and deployment
 
-### [Module 5: Data Platforms](05-data-platforms/)
+### [Module 5: Agentic Data Platforms](05-data-platforms/)
 
 - Building end-to-end data pipelines with Bruin
 - Data ingestion, transformation, and quality
-- Deployment to cloud (BigQuery)
+- Using AI agents to work with data pipelines
+- Deploying pipelines to the cloud
 
 ### [Module 6: Batch Processing](06-batch/)
 
@@ -202,23 +195,11 @@ Share your progress as you go — see the [learning in public guide](https://dat
 
 ## Sponsors
 
-A special thanks to our course sponsors for making this initiative possible!
-
-<p align="center">
-  <a href="https://kestra.io/">
-    <img height="120" src="images/kestra.svg">
-  </a>
-</p>
+Thanks to Bruin for supporting the 2027 cohort. Find materials from earlier years in [Previous Cohorts](cohorts/).
 
 <p align="center">
   <a href="https://getbruin.com/">
     <img height="110" src="images/bruin.svg">
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://dlthub.com/">
-    <img height="90" src="images/dlthub.png">
   </a>
 </p>
 

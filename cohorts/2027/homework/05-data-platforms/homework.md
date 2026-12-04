@@ -1,4 +1,4 @@
-# Module 5 Homework: Data Platforms with Bruin [DRAFT]
+# Module 5 Homework: Agentic Data Platforms with Bruin [DRAFT]
 
 > [!NOTE]
 > This is a draft carried over from the 2026 cohort. The questions, datasets and
@@ -10,7 +10,7 @@ In this homework, we'll use Bruin to build a complete data pipeline, from ingest
 1. Install Bruin CLI: `curl -LsSf https://getbruin.com/install/cli | sh`
 2. Initialize the zoomcamp template: `bruin init zoomcamp my-pipeline`
 3. Configure your `.bruin.yml` with a DuckDB connection
-4. Follow the tutorial in the [main module README](README.md)
+4. Follow the tutorial in the [main module README](../../../../05-data-platforms/README.md)
 
 After completing the setup, you should have a working NYC taxi data pipeline.
 
@@ -106,7 +106,7 @@ You're running a Bruin pipeline for the first time on a new DuckDB database. Wha
 
 ## Submitting the solutions
 
-- Form for submitting: <https://courses.datatalks.club/de-zoomcamp-2026/homework/hw5>
+- The submission form will open on the [course platform](https://courses.datatalks.club/) when the 2027 homework is released.
 
 =======
 
@@ -121,7 +121,7 @@ Read more about the benefits [here](https://aishippingblog.com/p/benefits-of-lea
 ```
 🚀 Week 5 of Data Engineering Zoomcamp by @DataTalksClub complete!
 
-Just finished Module 5 - Data Platforms with Bruin. Learned how to:
+Just finished Module 5 - Agentic Data Platforms with Bruin. Learned how to:
 
 ✅ Build end-to-end ELT pipelines with Bruin
 ✅ Configure environments and connections
@@ -143,7 +143,7 @@ You can sign up here: https://github.com/DataTalksClub/data-engineering-zoomcamp
 ```
 📊 Module 5 of Data Engineering Zoomcamp done!
 
-- Data Platforms with Bruin
+- Agentic Data Platforms with Bruin
 - End-to-end ELT pipelines
 - Data quality & lineage
 - Deployment to BigQuery

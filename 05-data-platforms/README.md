@@ -1,4 +1,4 @@
-# Data Platforms
+# Agentic Data Platforms
 
 ## Units
 
@@ -15,6 +15,7 @@
 
 ## Homework
 
+[View the 2027 homework draft](../cohorts/2027/homework/05-data-platforms/homework.md).
 
 # Community notes
 

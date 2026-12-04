@@ -1,8 +1,5 @@
 ---
-video_url: https://www.youtube.com/watch?v=-JLnp-iLins
-video_duration_seconds: 301
 prev_url: ../01-docker-terraform/13-gcp-overview.md
-next_url: 02-what-is-kestra.md
 ---
 # What is Workflow Orchestration?
 
@@ -18,8 +15,8 @@ A workflow orchestrator might do the following tasks:
 In data engineering, you often need to move data from one place, to another, sometimes with some modifications made to the data in the middle. This is where a workflow orchestrator can help out by managing these steps, while giving us visibility into it at the same time.
 
 
-In this module, we're going to build our own data pipeline using ETL (Extract, Transform Load) with Kestra at the core of the operation, but first we need to understand a bit more about how Kestra works before we can get building!
+In this module, you will build a data pipeline with an orchestrator of your choice. Start by identifying the tasks, the order in which they need to run, and the schedule or event that should trigger the workflow.
 
 <!-- nav:start -->
-[← Previous: GCP Overview](../01-docker-terraform/13-gcp-overview.md) · [Next: What is Kestra? →](02-what-is-kestra.md)
+[← Previous: GCP Overview](../01-docker-terraform/13-gcp-overview.md)
 <!-- nav:end -->
