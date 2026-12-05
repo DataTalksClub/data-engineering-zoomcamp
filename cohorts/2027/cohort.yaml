@@ -3,7 +3,7 @@ content_id: c59e98a5-654f-4971-93c2-b49e4d6b2b14
 identifier: "2027"
 course: de-zoomcamp
 delivery: live
-published: false
+published: true
 start_date: "2027-01-18"
 end_date: "2027-04-12"
 curriculum: current
