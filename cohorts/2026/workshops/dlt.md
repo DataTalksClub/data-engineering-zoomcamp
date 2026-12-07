@@ -21,7 +21,7 @@ The session is fully practical and code-driven. By the end of the workshop, you'
 * [Workshop instructions](dlt/README.md)
 * [dlt Pipeline Overview Notebook (Google Colab)](https://colab.research.google.com/github/anair123/data-engineering-zoomcamp/blob/workshop/dlt_2026/cohorts/2026/workshops/dlt/dlt_Pipeline_Overview.ipynb)
 * [Homework](dlt/dlt_homework.md)
-* [Homework submission form](https://courses.datatalks.club/de-zoomcamp-2026/homework/dlt)
+* [Homework submission form](https://datatalks.club/courses/de-zoomcamp-2026/homework/dlt)
 
 ## About the Speaker
 

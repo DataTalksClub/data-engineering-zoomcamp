@@ -308,7 +308,7 @@ Write the most popular destination, your answer should be *either* the zone ID o
 
 ## Submitting the solutions
 
-* Form for submitting: https://courses.datatalks.club/de-zoomcamp-2024/homework/hw6
+* Form for submitting: https://datatalks.club/courses/de-zoomcamp-2024/homework/hw6
 
 
 ## Solution

@@ -88,7 +88,7 @@ If multiple answers are correct, select any
 
 ## Submitting the solutions
 
-- Form for submitting: https://courses.datatalks.club/de-zoomcamp-2026/homework/hw6
+- Form for submitting: https://datatalks.club/courses/de-zoomcamp-2026/homework/hw6
 - Deadline: See the website
 
 

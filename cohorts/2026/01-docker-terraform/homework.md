@@ -159,7 +159,7 @@ Answers:
 
 ## Submitting the solutions
 
-* Form for submitting: https://courses.datatalks.club/de-zoomcamp-2026/homework/hw1
+* Form for submitting: https://datatalks.club/courses/de-zoomcamp-2026/homework/hw1
 
 
 ## Learning in Public

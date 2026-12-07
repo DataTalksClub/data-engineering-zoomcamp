@@ -1,6 +1,6 @@
 ## Leaderboard 
 
-This is the top [100 leaderboard](https://courses.datatalks.club/de-zoomcamp-2024/leaderboard)
+This is the top [100 leaderboard](https://datatalks.club/courses/de-zoomcamp-2024/leaderboard)
 of participants of Data Engineering Zoomcamp 2024 edition!
 
 <table>

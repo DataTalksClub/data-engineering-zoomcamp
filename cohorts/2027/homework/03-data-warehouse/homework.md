@@ -124,7 +124,7 @@ No Points: Write a `SELECT count(*)` query FROM the materialized table you creat
 
 ## Submitting the solutions
 
-The submission form will open on the [course platform](https://courses.datatalks.club/) when the 2027 homework is released.
+The submission form will open on the [course platform](https://datatalks.club/courses) when the 2027 homework is released.
 
 ## Learning in Public
 

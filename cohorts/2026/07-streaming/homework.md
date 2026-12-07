@@ -213,7 +213,7 @@ Which hour had the highest total tip amount?
 
 ## Submitting the solutions
 
-- Form for submitting: https://courses.datatalks.club/de-zoomcamp-2026/homework/hw7
+- Form for submitting: https://datatalks.club/courses/de-zoomcamp-2026/homework/hw7
 
 
 ## Learning in public
