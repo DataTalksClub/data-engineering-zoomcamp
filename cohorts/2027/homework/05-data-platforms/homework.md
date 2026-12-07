@@ -106,7 +106,7 @@ You're running a Bruin pipeline for the first time on a new DuckDB database. Wha
 
 ## Submitting the solutions
 
-- The submission form will open on the [course platform](https://courses.datatalks.club/) when the 2027 homework is released.
+- The submission form will open on the [course platform](https://datatalks.club/courses) when the 2027 homework is released.
 
 =======
 

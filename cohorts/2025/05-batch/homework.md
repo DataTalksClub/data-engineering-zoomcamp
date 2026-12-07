@@ -87,5 +87,5 @@ Using the zone lookup data and the Yellow October 2024 data, what is the name of
 
 ## Submitting the solutions
 
-- Form for submitting: https://courses.datatalks.club/de-zoomcamp-2025/homework/hw5
+- Form for submitting: https://datatalks.club/courses/de-zoomcamp-2025/homework/hw5
 - Deadline: See the website

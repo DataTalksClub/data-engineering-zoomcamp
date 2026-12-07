@@ -15,4 +15,4 @@ Find the files in the [NYC taxi dataset releases](https://github.com/DataTalksCl
 
 ## Submitting your work
 
-Put the workflow and the code you used in a public repository. The submission form will open on the [course platform](https://courses.datatalks.club/) when the 2027 homework is released.
+Put the workflow and the code you used in a public repository. The submission form will open on the [course platform](https://datatalks.club/courses) when the 2027 homework is released.

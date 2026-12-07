@@ -184,7 +184,7 @@ We challenge you to try out the different methods explored in the workshop when 
 
 ## Submitting the solutions
 
-- Form for submitting: https://courses.datatalks.club/de-zoomcamp-2026/homework/dlt
+- Form for submitting: https://datatalks.club/courses/de-zoomcamp-2026/homework/dlt
 - Deadline: See the website
 
 ## Tips

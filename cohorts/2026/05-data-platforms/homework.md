@@ -103,7 +103,7 @@ You're running a Bruin pipeline for the first time on a new DuckDB database. Wha
 
 ## Submitting the solutions
 
-- Form for submitting: <https://courses.datatalks.club/de-zoomcamp-2026/homework/hw5>
+- Form for submitting: <https://datatalks.club/courses/de-zoomcamp-2026/homework/hw5>
 
 =======
 

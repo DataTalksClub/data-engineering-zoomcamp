@@ -5,7 +5,7 @@
 > Europe/Berlin. Homework instructions and questions are still drafts and are
 > finalized module by module as the cohort progresses.
 
-* [Register](https://courses.datatalks.club/register/de-zoomcamp/)
+* [Register](https://datatalks.club/courses/de-zoomcamp#register)
 
 * [FAQ](https://datatalks.club/faq/data-engineering-zoomcamp.html)
 * [Course Playlist](https://www.youtube.com/playlist?list=PL3MmuxUbc_hJed7dXYoJw8DoCuVHhGEQb)
