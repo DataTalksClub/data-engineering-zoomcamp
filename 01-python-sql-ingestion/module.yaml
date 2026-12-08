@@ -1,0 +1,20 @@
+schema_version: 2
+content_id: 8d1167f2-8637-4877-aa67-f973d9b06071
+title: "Python, SQL, and Ingestion"
+summary: "Ingest 2026 NYC Taxi data locally with Python and DuckDB, write analytical SQL, load API sources, validate raw data, and manage reproducible environments with Git and uv."
+units:
+  - content_id: 18d64b29-1878-4ecf-b34d-4d3154224c50
+    title: "Ingesting NYC Taxi Data with Python and DuckDB"
+    path: 01-ingesting-nyc-taxi-data-with-python-and-duckdb.md
+  - content_id: 771662a7-76a7-48c4-822d-f6120222cb38
+    title: "SQL Joins, Aggregations, and Window Functions"
+    path: 02-sql-joins-aggregations-and-window-functions.md
+  - content_id: c27e0eda-d411-45a2-9b0e-a1bd298c9b58
+    title: "Loading an API Source"
+    path: 03-loading-an-api-source.md
+  - content_id: d17b4210-939d-4576-9bed-8a41ca6edf24
+    title: "Checking Raw Data"
+    path: 04-checking-raw-data.md
+  - content_id: 3cc6ea14-7376-4414-8d8f-3005afa93251
+    title: "Reproducible Ingestion with Git and uv"
+    path: 05-reproducible-ingestion-with-git-and-uv.md

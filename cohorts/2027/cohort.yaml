@@ -8,20 +8,12 @@ start_date: "2027-01-18"
 end_date: "2027-04-12"
 curriculum: current
 homework:
-  - module: 01-docker-terraform
-    source: cohorts/2027/homework/01-docker-terraform/homework.yaml
+  - module: 01-python-sql-ingestion
   - module: 02-workflow-orchestration
-    source: cohorts/2027/homework/02-workflow-orchestration/homework.yaml
-  - module: 03-data-warehouse
-    source: cohorts/2027/homework/03-data-warehouse/homework.yaml
+  - module: 03-warehouses-lakehouses
   - module: 04-analytics-engineering
-    source: cohorts/2027/homework/04-analytics-engineering/homework.yaml
-  - module: 05-data-platforms
-    source: cohorts/2027/homework/05-data-platforms/homework.yaml
-  - module: 06-batch
-    source: cohorts/2027/homework/06-batch/homework.yaml
-  - module: 07-streaming
-    source: cohorts/2027/homework/07-streaming/homework.yaml
+  - module: 05-ai-data-platform
+  - module: 06-shipping-operating-pipelines
 review_criteria:
   - cohorts/2027/review_criteria/de-zoomcamp-project.yaml
 projects:

@@ -1,0 +1,17 @@
+schema_version: 2
+content_id: b4bf6860-fc83-4a6e-bb0b-60eef24777e1
+title: "Shipping and Operating Data Pipelines"
+summary: "Package data pipelines in Docker, test changes in CI, deploy scheduled jobs, and monitor and recover from production failures."
+units:
+  - content_id: ff09b3de-5c80-4200-a017-c38f62cf38c6
+    title: "Packaging a Job with Docker"
+    path: 01-packaging-a-job-with-docker.md
+  - content_id: 49ef6fcc-1ad5-4476-9455-a291de3e5132
+    title: "Testing a Pull Request in CI"
+    path: 02-testing-a-pull-request-in-ci.md
+  - content_id: 5b34c420-f24d-4ba1-8e3f-4274fcbd4633
+    title: "Deploying a Scheduled Job"
+    path: 03-deploying-a-scheduled-job.md
+  - content_id: dd64cf3c-b93b-4853-9ff8-21907a7a4093
+    title: "Monitoring and Recovering a Failed Run"
+    path: 04-monitoring-and-recovering-a-failed-run.md

@@ -2,8 +2,8 @@
 
 > [!NOTE]
 > The cohort starts on Monday, 18 January 2027, with a launch stream at 17:00
-> Europe/Berlin. Homework instructions and questions are still drafts and are
-> finalized module by module as the cohort progresses.
+> Europe/Berlin. Homework instructions and questions are still to be published
+> module by module as the cohort progresses.
 
 * [Register](https://datatalks.club/courses/de-zoomcamp#register)
 
@@ -11,40 +11,24 @@
 * [Course Playlist](https://www.youtube.com/playlist?list=PL3MmuxUbc_hJed7dXYoJw8DoCuVHhGEQb)
 
 
-[**Module 1: Containerization and Infrastructure as Code**](../../01-docker-terraform/)
-
-* [Homework](homework/01-docker-terraform/homework.md)
-
+[**Module 1: Python, SQL, and Ingestion**](../../01-python-sql-ingestion/)
 
 [**Module 2: Workflow Orchestration**](../../02-workflow-orchestration/)
 
-* [Homework](homework/02-workflow-orchestration/homework.md)
-
-
-[**Module 3: Data Warehousing**](../../03-data-warehouse/)
-
-* [Homework](homework/03-data-warehouse/homework.md)
-
+[**Module 3: Warehouses and Lakehouses**](../../03-warehouses-lakehouses/)
 
 [**Module 4: Analytics Engineering**](../../04-analytics-engineering/)
 
-* [Homework](homework/04-analytics-engineering/homework.md)
+[**Module 5: AI Data Platform**](../../05-ai-data-platform/)
 
+[**Module 6: Shipping and Operating Data Pipelines**](../../06-shipping-operating-pipelines/)
 
-[**Module 5: Agentic Data Platforms**](../../05-data-platforms/)
+## Optional Resources & Workshops
 
-* [Homework](homework/05-data-platforms/homework.md)
-
-
-[**Module 6: Batch Processing**](../../06-batch/)
-
-* [Homework](homework/06-batch/homework.md)
-
-
-[**Module 7: Streaming**](../../07-streaming/)
-
-* [Homework](homework/07-streaming/homework.md)
-
+* [Batch Processing with Spark](../../06-batch/)
+* [Streaming with Kafka and Flink](../../07-streaming/)
+* [Docker and Terraform](../../01-docker-terraform/)
+* [BigQuery Data Warehousing](../../03-data-warehouse/)
 
 [**Project**](project.md)
 

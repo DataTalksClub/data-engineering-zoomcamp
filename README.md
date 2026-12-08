@@ -79,54 +79,65 @@ Self-paced steps:
 
 ## 2027 Syllabus
 
-See the [2027 cohort page](cohorts/2027/) for homework and project links.
+See the [2027 cohort page](cohorts/2027/) for dates, project deadlines, and cohort details.
 
 [View the 2027 course diagram](images/architecture/data-engineering-zoomcamp-2027-course-plan.png).
 
-### [Module 1: Containerization and Infrastructure as Code](01-docker-terraform/)
+### [Module 1: Python, SQL, and Ingestion](01-python-sql-ingestion/)
 
-- Introduction to GCP
-- Docker and Docker Compose
-- Running PostgreSQL with Docker
-- Infrastructure setup with Terraform
-- Homework
+- Ingesting NYC Taxi Data with Python and DuckDB
+- SQL Joins, Aggregations, and Window Functions
+- Loading an API Source
+- Checking Raw Data
+- Reproducible Ingestion with Git and uv
 
 ### [Module 2: Workflow Orchestration](02-workflow-orchestration/)
 
-- Data Lakes and Workflow Orchestration
-- Scheduling, backfills, and monitoring
-- Build a data pipeline with an orchestrator of your choice
+- Tasks, Dependencies, and Schedules
+- Scheduling the Taxi Pipeline
+- Retries and Safe Reruns
+- Backfilling a Missing Month
+- Debugging a Failed Run
 
-### [Module 3: Data Warehousing](03-data-warehouse/)
+### [Module 3: Warehouses and Lakehouses](03-warehouses-lakehouses/)
 
-- Introduction to BigQuery
-- Partitioning, clustering, and best practices
-- Machine learning in BigQuery
+- Warehouses, Lakes, and Lakehouses
+- Querying Parquet and Reading Query Plans
+- Object Storage, Access, and Cost
+- Iceberg Tables and Snapshots
+- Catalogs
 
 ### [Module 4: Analytics Engineering](04-analytics-engineering/)
 
-- Analytics Engineering and Data Modeling
-- dbt (data build tool) with DuckDB & BigQuery
-- Testing, documentation, and deployment
+- Setting Up dbt Core and DuckDB
+- Facts, Dimensions, and Grain
+- Sources, Staging, and Data Marts
+- Incremental Models and Source Freshness
+- Data Quality and Model Contracts
+- Guardrails for AI-Assisted dbt Changes
 
-### [Module 5: Agentic Data Platforms](05-data-platforms/)
+### [Module 5: AI Data Platform](05-ai-data-platform/)
 
-- Building end-to-end data pipelines with Bruin
-- Data ingestion, transformation, and quality
-- Using AI agents to work with data pipelines
-- Deploying pipelines to the cloud
+- Building a Pipeline with Bruin
+- Assets and Lineage
+- Diagnosing a Failed Run with an AI Agent
+- Reviewing and Validating Agent Changes
+- Publishing Trusted Data for AI
 
-### [Module 6: Batch Processing](06-batch/)
+### [Module 6: Shipping and Operating Data Pipelines](06-shipping-operating-pipelines/)
 
-- Introduction to Apache Spark
-- DataFrames and SQL
-- Internals of GroupBy and Joins
+- Packaging a Job with Docker
+- Testing a Pull Request in CI
+- Deploying a Scheduled Job
+- Monitoring and Recovering a Failed Run
 
-### [Module 7: Streaming](07-streaming/)
+### Optional Resources & Workshops
 
-- Introduction to Kafka
-- Kafka Streams and KSQL
-- Schema management with Avro
+Separate from the six core modules, the repository preserves optional resources and workshops for deeper exploration:
+
+- Batch processing with Spark: [06-batch/](06-batch/)
+- Streaming with Kafka and Flink (and Iceberg/Polaris): [07-streaming/](07-streaming/)
+- Containerization, Terraform, and cloud warehousing: [01-docker-terraform/](01-docker-terraform/) · [03-data-warehouse/](03-data-warehouse/)
 
 ## Final Project
 
