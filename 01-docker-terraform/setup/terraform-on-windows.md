@@ -83,7 +83,7 @@ terraform init
 
 Optionally you can configure your terraform files (`variables.tf`) to include your project id:
 
-```bash
+```hcl
 variable "project" {
   description = "Your GCP Project ID"
   default = "ny-rides-alexey"

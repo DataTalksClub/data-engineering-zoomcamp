@@ -92,9 +92,9 @@ WHERE
 LIMIT 100;
 ```
 
-## LEFT, RIGHT, and OUTER JOINS
+## LEFT, RIGHT, and FULL OUTER JOINS
 
-Using LEFT, RIGHT, and OUTER JOINS when some Location IDs are not in either Tables:
+Using LEFT, RIGHT, and FULL OUTER JOINS when some Location IDs are not in either Tables:
 
 ```sql
 DELETE FROM zones WHERE "LocationID" = 142;
@@ -139,7 +139,7 @@ SELECT
     CONCAT(zdo."Borough", ' | ', zdo."Zone") AS "dropoff_loc"
 FROM
     yellow_taxi_trips t
-OUTER JOIN
+FULL OUTER JOIN
     zones zpu ON t."PULocationID" = zpu."LocationID"
 JOIN
     zones zdo ON t."DOLocationID" = zdo."LocationID"

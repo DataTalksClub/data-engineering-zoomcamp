@@ -4,6 +4,8 @@
 
 ### Execution
 
+Run these commands from the [`terraform_with_variables`](terraform_with_variables) folder (the `-var` flags require the variables declared in its `variables.tf`). In [`terraform_basic`](terraform_basic) the values are hard-coded in `main.tf`, so omit the `-var` flags there.
+
 ```shell
 # Refresh service-account's auth-token for this session
 gcloud auth application-default login

@@ -16,10 +16,10 @@ networking, storage, big data, identity, and machine learning:
 
 ![Cloud services grouped into compute, management, networking, storage and databases, big data, identity and security, and machine learning families.](images/cloud-service-families.png)
 
-(Concepts explained in Week 2 - Data Ingestion)
+(Concepts explained in [Module 3 - Data Warehouse](../03-data-warehouse/))
 
 ## Initial Setup
-For this course, we'll use a free version (upto EUR 300 credits).
+For this course, we'll use a free trial (up to $300 in credits).
 
 1. Create an account with your Google email ID
 2. Setup your first [project](https://console.cloud.google.com/) if you haven't already
@@ -52,7 +52,7 @@ For this course, we'll use a free version (upto EUR 300 credits).
    ```
 
 ## Terraform Workshop to create GCP Infra
-Continue [here](./terraform): `week_1_basics_n_setup/1_terraform_gcp/terraform`
+Continue [here](./terraform): `01-docker-terraform/terraform`
 
 <!-- nav:start -->
 [← Previous: Terraform Overview](12-terraform-overview.md) · [Next: What is Workflow Orchestration? →](../02-workflow-orchestration/01-what-is-workflow-orchestration.md)
