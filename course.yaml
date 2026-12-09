@@ -22,11 +22,11 @@ cohorts:
     content: cohorts/2022
     legacy: true
 description: |
-  Data Engineering Zoomcamp is a free course that takes you from data engineering basics to building your own data pipelines. No previous data engineering experience is required.
+  Data Engineering Zoomcamp is a free course that takes you from data engineering basics to building your own data pipelines. You don't need previous data engineering experience.
 
   The course runs for twelve weeks. You start with Python and SQL, ingestion, and workflow orchestration. Then you move on to warehouses and lakehouses, analytics engineering, AI data platforms, and running pipelines in production.
 
-  You get two attempts to submit the final project, and each attempt gets a week of peer review. Optional workshops cover Spark, streaming with Kafka and Flink, Iceberg/Polaris, and Terraform/cloud.
+  You get two attempts to submit the final project, with a week of peer review after each one. You can also take optional workshops on Spark, streaming with Kafka and Flink, Iceberg/Polaris, and Terraform/cloud.
 outcome: Learn data engineering from scratch and build pipelines that move data from sources to a warehouse.
 starting_point: You're new to data engineering and want to understand how production data pipelines fit together.
 project_summary: |-
@@ -38,7 +38,7 @@ progression:
   - heading: Start with basic coding skills
     description: You can write code but haven't built a data pipeline from source to warehouse.
   - heading: Practice ingestion, orchestration, warehouses and analytics engineering
-    description: Six modules take you from Python and SQL to warehouses, lakehouses, analytics engineering, and AI data platforms.
+    description: In six modules you go from Python and SQL to warehouses, lakehouses, analytics engineering, and AI data platforms.
   - heading: Finish with a data pipeline from source to dashboard
     description: You build a final project that takes data from ingestion to a dashboard.
 urls:
