@@ -1,5 +1,5 @@
 <h1 align="center">
-    Data Engineering Zoomcamp: A Free 9-Week Course on Data Engineering Fundamentals
+    Data Engineering Zoomcamp: A Free 12-Week Course on Data Engineering Fundamentals
 </h1>
 
 <p align="center">
@@ -37,7 +37,7 @@ Master the fundamentals of data engineering by building an end-to-end data pipel
 
 ## About the Course
 
-This free 9-week course teaches the fundamentals of data engineering by building an end-to-end data pipeline from scratch. It consists of structured modules, hands-on workshops, and a final project, giving you practical experience with industry-standard tools and best practices.
+This free 12-week course teaches the fundamentals of data engineering by building an end-to-end data pipeline from scratch. It consists of structured modules, hands-on workshops, and a final project, giving you practical experience with industry-standard tools and best practices.
 
 ## Who Should Join
 
