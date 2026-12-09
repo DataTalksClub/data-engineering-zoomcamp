@@ -27,6 +27,10 @@ description: |
   The course runs for twelve weeks: six core modules covering Python, SQL, and ingestion, workflow orchestration, warehouses and lakehouses, analytics engineering, AI data platforms, and shipping and operating data pipelines, followed by the final project, with two submission attempts and a week of peer review after each. Optional workshops cover Spark, streaming with Kafka and Flink, Iceberg/Polaris, and Terraform/cloud.
 outcome: Build production-grade data pipelines with industry-standard tools, starting from data engineering fundamentals.
 starting_point: You are new to data engineering and want to understand how production data pipelines fit together.
+project_summary: |-
+  By the end of the course you build your own end-to-end data pipeline. Pick a dataset that interests you, any except the NYC taxi data used in the modules. Load it into a data lake in batch or as a stream, move it into a data warehouse and transform it there. Then show the results on a dashboard with at least two tiles. You can use the tools from the course or alternatives you prefer.
+
+  Other participants score your project on seven criteria. They check the problem description, the cloud setup and infrastructure as code, and data ingestion. They also check the data warehouse, the transformations, the dashboard and how easy the project is to reproduce. To complete the project, you also review three of your peers' projects. You get two attempts: if you miss the first deadline or don't pass, submit again in the second.
 prerequisites: You can write Python and SQL, use the command line, and have some Docker familiarity.
 progression:
   - heading: I can write code, but the pipeline is still a black box

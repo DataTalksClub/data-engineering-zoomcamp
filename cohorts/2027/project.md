@@ -1,7 +1,5 @@
-## Course Project
-
-The goal of this project is to apply everything we learned
-in this course and build an end-to-end data pipeline.
+Build an end-to-end data pipeline. The goal of this project is to apply
+everything we learned in this course.
 
 You will have two attempts to submit your project. If you don't have 
 time to submit your project by the end of attempt #1 (you started the 
