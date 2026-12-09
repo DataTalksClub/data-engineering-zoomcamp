@@ -155,13 +155,13 @@ Certificates are awarded to learners who complete the final project during a liv
 
 - [Alexey Grigorev](https://linkedin.com/in/agrigorev)
 - [Michael Shoemaker](https://www.linkedin.com/in/michaelshoemaker1/)
-- [Will Russell](https://www.linkedin.com/in/wrussell1999/)
-- [Anna Geller](https://www.linkedin.com/in/anna-geller-12a86811a/)
 - [Juan Manuel Perafan](https://www.linkedin.com/in/jmperafan/)
 - [Arsalan Noorafkan](https://www.linkedin.com/in/arsalan0/)
 
 Past instructors:
 
+- [Will Russell](https://www.linkedin.com/in/wrussell1999/)
+- [Anna Geller](https://www.linkedin.com/in/anna-geller-12a86811a/)
 - [Victoria Perez Mola](https://www.linkedin.com/in/victoriaperezmola/)
 - [Ankush Khanna](https://linkedin.com/in/ankushkhanna2)
 - [Sejal Vaidya](https://www.linkedin.com/in/vaidyasejal/)
