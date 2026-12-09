@@ -258,3 +258,25 @@ A: Yes, you can start anytime. Certificates require completing the final project
 All the activity at DataTalks.Club mainly happens on [Slack](https://datatalks.club/slack.html). We post updates there and discuss different aspects of data, career questions, and more.
 
 At DataTalks.Club, we organize online events, community activities, and free courses. You can learn more about what we do at [DataTalks.Club docs](https://datatalks.club/docs/general/).
+
+## Previous Cohort Materials
+
+Related material from the previous cohort:
+
+- [2026 archived Introduction and Prerequisites module][archived-module-1]
+- [2026 archived Workflow Orchestration module][archived-module-2]
+- [2026 archived Data Warehouse module][archived-module-3]
+- [2026 archived Analytics Engineering module][archived-module-4]
+- [2026 archived Data Platforms module][archived-module-5]
+- [2026 archived Batch Processing module][archived-module-6]
+- [2026 archived Stream Processing module][archived-module-7]
+
+[archived-module-1]: cohorts/2026/01-docker-terraform/README.md
+[archived-module-2]: cohorts/2026/02-workflow-orchestration/README.md
+[archived-module-3]: cohorts/2026/03-data-warehouse/README.md
+[archived-module-4]: cohorts/2026/04-analytics-engineering/README.md
+[archived-module-5]: cohorts/2026/05-data-platforms/README.md
+[archived-module-6]: cohorts/2026/06-batch/README.md
+[archived-module-7]: cohorts/2026/07-streaming/README.md
+
+For links that use the original folder layout, see the [2026 repository snapshot](https://github.com/DataTalksClub/data-engineering-zoomcamp/tree/a66ad5da2598d7ac147b37eec29632c93f4b1d9d).

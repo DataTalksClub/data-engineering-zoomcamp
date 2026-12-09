@@ -22,3 +22,11 @@ Build and operate unified local-first data pipelines with [Bruin](https://getbru
 * Add your notes here (above this line)
 
 </details>
+
+## Previous Cohort Materials
+
+Related material from the previous cohort:
+
+- [2026 archived Data Platforms module][archived-module]
+
+[archived-module]: ../cohorts/2026/05-data-platforms/README.md

@@ -40,3 +40,11 @@
 * [Notes by Shayan Shafiee Moghadam](https://github.com/shayansm2/eng-notebook/blob/main/kafka/readme.md)
 * Add your notes here (above this line)
 </details>
+
+## Previous Cohort Materials
+
+Related material from the previous cohort:
+
+- [2026 archived Stream Processing module][archived-module]
+
+[archived-module]: ../cohorts/2026/07-streaming/README.md

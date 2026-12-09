@@ -51,3 +51,11 @@ Transform raw 2026 NYC Taxi data into tested, documented analytical models using
 * Add your notes here (above this line)
 
 </details>
+
+## Previous Cohort Materials
+
+Related material from the previous cohort:
+
+- [2026 archived Analytics Engineering module][archived-module]
+
+[archived-module]: ../cohorts/2026/04-analytics-engineering/README.md

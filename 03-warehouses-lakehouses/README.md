@@ -13,3 +13,11 @@ Explore how analytical storage works under the hood—from columnar Parquet file
 ## Optional Resources
 
 * [Previous BigQuery Data Warehouse materials](../03-data-warehouse/) - Legacy BigQuery and GCS lessons kept available as optional reference material.
+
+## Previous Cohort Materials
+
+Related material from the previous cohort:
+
+- [2026 archived Data Warehouse module][archived-module]
+
+[archived-module]: ../cohorts/2026/03-data-warehouse/README.md

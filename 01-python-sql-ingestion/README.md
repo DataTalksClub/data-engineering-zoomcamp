@@ -13,3 +13,11 @@ Build a portable, local-first ingestion foundation using 2026 NYC Taxi data, Pyt
 ## Optional Resources
 
 * [Previous Docker and Terraform materials](../01-docker-terraform/) - Legacy containerization and cloud provisioning lessons kept available as optional reference material.
+
+## Previous Cohort Materials
+
+Related material from the previous cohort:
+
+- [2026 archived Introduction and Prerequisites module][archived-module]
+
+[archived-module]: ../cohorts/2026/01-docker-terraform/README.md

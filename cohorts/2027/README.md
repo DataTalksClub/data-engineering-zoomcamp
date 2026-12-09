@@ -33,3 +33,23 @@
 [**Project**](project.md)
 
 [Previous Cohorts](../)
+
+## Previous Cohort Materials
+
+Related material from the previous cohort:
+
+- [2026 archived Introduction and Prerequisites module][archived-module-1]
+- [2026 archived Workflow Orchestration module][archived-module-2]
+- [2026 archived Data Warehouse module][archived-module-3]
+- [2026 archived Analytics Engineering module][archived-module-4]
+- [2026 archived Data Platforms module][archived-module-5]
+- [2026 archived Batch Processing module][archived-module-6]
+- [2026 archived Stream Processing module][archived-module-7]
+
+[archived-module-1]: ../2026/01-docker-terraform/README.md
+[archived-module-2]: ../2026/02-workflow-orchestration/README.md
+[archived-module-3]: ../2026/03-data-warehouse/README.md
+[archived-module-4]: ../2026/04-analytics-engineering/README.md
+[archived-module-5]: ../2026/05-data-platforms/README.md
+[archived-module-6]: ../2026/06-batch/README.md
+[archived-module-7]: ../2026/07-streaming/README.md

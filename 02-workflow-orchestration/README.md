@@ -13,3 +13,11 @@ Learn how to turn standalone ingestion and SQL scripts into reliable, scheduled 
 ## Previous edition
 
 The [previous edition's lessons and examples](https://github.com/DataTalksClub/data-engineering-zoomcamp/blob/7cd81ea554641cb389204a509a1273f58ca8e33b/02-workflow-orchestration/README.md) use Kestra and remain available for self-paced study.
+
+## Previous Cohort Materials
+
+Related material from the previous cohort:
+
+- [2026 archived Workflow Orchestration module][archived-module]
+
+[archived-module]: ../cohorts/2026/02-workflow-orchestration/README.md
