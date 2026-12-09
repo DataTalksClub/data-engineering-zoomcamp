@@ -6,22 +6,23 @@
 > module by module as the cohort progresses.
 
 * [Register](https://datatalks.club/courses/de-zoomcamp#register)
+* [2027 cohort dashboard](https://datatalks.club/courses/de-zoomcamp/2027)
 
 * [FAQ](https://datatalks.club/faq/data-engineering-zoomcamp.html)
 * [Course Playlist](https://www.youtube.com/playlist?list=PL3MmuxUbc_hJed7dXYoJw8DoCuVHhGEQb)
 
 
-[**Module 1: Python, SQL, and Ingestion**](../../01-python-sql-ingestion/)
+[**Module 1: Python, SQL, and Ingestion**](../../01-python-sql-ingestion/) — homework coming
 
-[**Module 2: Workflow Orchestration**](../../02-workflow-orchestration/)
+[**Module 2: Workflow Orchestration**](../../02-workflow-orchestration/) — homework coming
 
-[**Module 3: Warehouses and Lakehouses**](../../03-warehouses-lakehouses/)
+[**Module 3: Warehouses and Lakehouses**](../../03-warehouses-lakehouses/) — homework coming
 
-[**Module 4: Analytics Engineering**](../../04-analytics-engineering/)
+[**Module 4: Analytics Engineering**](../../04-analytics-engineering/) — homework coming
 
-[**Module 5: AI Data Platform**](../../05-ai-data-platform/)
+[**Module 5: AI Data Platform**](../../05-ai-data-platform/) — homework coming
 
-[**Module 6: Shipping and Operating Data Pipelines**](../../06-shipping-operating-pipelines/)
+[**Module 6: Shipping and Operating Data Pipelines**](../../06-shipping-operating-pipelines/) — homework coming
 
 ## Optional Resources & Workshops
 

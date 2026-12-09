@@ -16,7 +16,7 @@ your project can't be considered complete.
 ### Submitting
 
 Submit your project and your peer reviews on the course page on
-[DataTalks.Club](https://datatalks.club/). Each attempt has its own
+[DataTalks.Club](https://datatalks.club/courses/de-zoomcamp/2027). Each attempt has its own
 submission and peer-review deadline. After the submission deadline,
 the course page shows the three projects assigned to you for review:
 evaluate each of them.
