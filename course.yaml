@@ -33,11 +33,11 @@ project_summary: |-
   Other participants score your project on seven criteria. They check the problem description, the cloud setup and infrastructure as code, and data ingestion. They also check the data warehouse, the transformations, the dashboard and how easy the project is to reproduce. To complete the project, you also review three of your peers' projects. You get two attempts: if you miss the first deadline or don't pass, submit again in the second.
 prerequisites: You can write Python and SQL, use the command line, and have some Docker familiarity.
 progression:
-  - heading: I can write code, but the pipeline is still a black box
+  - heading: Start with basic coding skills
     description: I want to understand how data moves from a source into a dependable analytical system.
-  - heading: I connect every stage of the data journey
+  - heading: Practice ingestion, orchestration, warehouses and analytics engineering
     description: I practice ingestion, orchestration, warehouses and lakehouses, analytics engineering, AI data platforms, and shipping pipelines.
-  - heading: I ship a production-grade data pipeline
+  - heading: Finish with a data pipeline from source to dashboard
     description: I bring the tools together in a final project that takes data from ingestion to useful output.
 urls:
   repository: https://github.com/DataTalksClub/data-engineering-zoomcamp
