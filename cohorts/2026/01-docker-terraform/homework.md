@@ -180,37 +180,33 @@ Don't worry about being perfect. Everyone starts somewhere, and people love foll
 
 ### Example post for LinkedIn
 
-```
-🚀 Week 1 of Data Engineering Zoomcamp by @DataTalksClub complete!
-
-Just finished Module 1 - Docker & Terraform. Learned how to:
-
-✅ Containerize applications with Docker and Docker Compose
-✅ Set up PostgreSQL databases and write SQL queries
-✅ Build data pipelines to ingest NYC taxi data
-✅ Provision cloud infrastructure with Terraform
-
-Here's my homework solution: <LINK>
-
-Following along with this amazing free course - who else is learning data engineering?
-
-You can sign up here: https://github.com/DataTalksClub/data-engineering-zoomcamp/
-```
+> 🚀 Week 1 of Data Engineering Zoomcamp by @DataTalksClub complete!
+>
+> Just finished Module 1 - Docker & Terraform. Learned how to:
+>
+> ✅ Containerize applications with Docker and Docker Compose\
+> ✅ Set up PostgreSQL databases and write SQL queries\
+> ✅ Build data pipelines to ingest NYC taxi data\
+> ✅ Provision cloud infrastructure with Terraform
+>
+> Here's my homework solution: [LINK]
+>
+> Following along with this amazing free course - who else is learning data engineering?
+>
+> You can sign up here: https://github.com/DataTalksClub/data-engineering-zoomcamp/
 
 ### Example post for Twitter/X
 
 
-```
-🐳 Module 1 of Data Engineering Zoomcamp done!
-
-- Docker containers
-- Postgres & SQL
-- Terraform & GCP
-- NYC taxi data pipeline
-
-My solution: <LINK>
-
-Free course by @DataTalksClub: https://github.com/DataTalksClub/data-engineering-zoomcamp/
-```
+> 🐳 Module 1 of Data Engineering Zoomcamp done!
+>
+> - Docker containers
+> - Postgres & SQL
+> - Terraform & GCP
+> - NYC taxi data pipeline
+>
+> My solution: [LINK]
+>
+> Free course by @DataTalksClub: https://github.com/DataTalksClub/data-engineering-zoomcamp/
 
 
