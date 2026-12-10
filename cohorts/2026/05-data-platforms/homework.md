@@ -115,37 +115,33 @@ Read more about the benefits [here](https://aishippingblog.com/p/benefits-of-lea
 
 ### Example post for LinkedIn
 
-```
-🚀 Week 5 of Data Engineering Zoomcamp by @DataTalksClub complete!
-
-Just finished Module 5 - Data Platforms with Bruin. Learned how to:
-
-✅ Build end-to-end ELT pipelines with Bruin
-✅ Configure environments and connections
-✅ Use materialization strategies for incremental processing
-✅ Add data quality checks to ensure data integrity
-✅ Deploy pipelines from local to cloud (BigQuery)
-
-Modern data platforms in a single CLI tool - no vendor lock-in!
-
-Here's my homework solution: <LINK>
-
-Following along with this amazing free course - who else is learning data engineering?
-
-You can sign up here: https://github.com/DataTalksClub/data-engineering-zoomcamp/
-```
+> 🚀 Week 5 of Data Engineering Zoomcamp by @DataTalksClub complete!
+>
+> Just finished Module 5 - Data Platforms with Bruin. Learned how to:
+>
+> ✅ Build end-to-end ELT pipelines with Bruin\
+> ✅ Configure environments and connections\
+> ✅ Use materialization strategies for incremental processing\
+> ✅ Add data quality checks to ensure data integrity\
+> ✅ Deploy pipelines from local to cloud (BigQuery)
+>
+> Modern data platforms in a single CLI tool - no vendor lock-in!
+>
+> Here's my homework solution: [LINK]
+>
+> Following along with this amazing free course - who else is learning data engineering?
+>
+> You can sign up here: https://github.com/DataTalksClub/data-engineering-zoomcamp/
 
 ### Example post for Twitter/X
 
-```
-📊 Module 5 of Data Engineering Zoomcamp done!
-
-- Data Platforms with Bruin
-- End-to-end ELT pipelines
-- Data quality & lineage
-- Deployment to BigQuery
-
-My solution: <LINK>
-
-Free course by @DataTalksClub: https://github.com/DataTalksClub/data-engineering-zoomcamp/
-```
+> 📊 Module 5 of Data Engineering Zoomcamp done!
+>
+> - Data Platforms with Bruin
+> - End-to-end ELT pipelines
+> - Data quality & lineage
+> - Deployment to BigQuery
+>
+> My solution: [LINK]
+>
+> Free course by @DataTalksClub: https://github.com/DataTalksClub/data-engineering-zoomcamp/
