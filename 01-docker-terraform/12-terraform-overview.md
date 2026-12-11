@@ -61,7 +61,7 @@ cloud platform:
     * Removes your stack from the Cloud
 
 ## Terraform Workshop to create GCP Infra
-Continue [here](./terraform): `week_1_basics_n_setup/1_terraform_gcp/terraform`
+Continue [here](./terraform): `01-docker-terraform/terraform`
 
 ## References
 https://learn.hashicorp.com/collections/terraform/gcp-get-started
