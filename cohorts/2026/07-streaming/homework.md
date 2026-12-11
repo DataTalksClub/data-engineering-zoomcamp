@@ -12,12 +12,12 @@ For this homework we will be using Green Taxi Trip data from October 2025:
 
 ## Setup
 
-We'll use the same infrastructure from the [workshop](../../../07-streaming/workshop/).
+We'll use the same infrastructure from the [workshop](workshop/).
 
 Follow the setup instructions: build the Docker image, start the services:
 
 ```bash
-cd 07-streaming/workshop/
+cd cohorts/2026/07-streaming/workshop/
 docker compose build
 docker compose up -d
 ```

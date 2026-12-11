@@ -53,7 +53,7 @@ CREATE TABLE tumbling_pickup_counts (
 );
 ```
 
-Copy `tumbling_job.py` to `07-streaming/workshop/src/job/` and run:
+Copy `tumbling_job.py` to `cohorts/2026/07-streaming/workshop/src/job/` and run:
 
 ```bash
 docker exec -it workshop-jobmanager-1 \
@@ -86,7 +86,7 @@ CREATE TABLE session_pickup_counts (
 );
 ```
 
-Copy `session_job.py` to `07-streaming/workshop/src/job/` and run:
+Copy `session_job.py` to `cohorts/2026/07-streaming/workshop/src/job/` and run:
 
 ```bash
 docker exec -it workshop-jobmanager-1 \
@@ -121,7 +121,7 @@ CREATE TABLE hourly_tips (
 );
 ```
 
-Copy `tip_job.py` to `07-streaming/workshop/src/job/` and run:
+Copy `tip_job.py` to `cohorts/2026/07-streaming/workshop/src/job/` and run:
 
 ```bash
 docker exec -it workshop-jobmanager-1 \

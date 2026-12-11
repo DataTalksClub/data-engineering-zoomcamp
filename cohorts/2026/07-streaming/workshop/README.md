@@ -25,7 +25,7 @@ Prerequisites:
 
 Code:
 
-- [Reference code](./) in this directory (`07-streaming/workshop/`)
+- [Reference code](./) in this directory (`cohorts/2026/07-streaming/workshop/`)
 - [Code created during the workshop](live/) by Alexey
 
 The README walks through building everything from scratch - you can follow
@@ -645,7 +645,7 @@ Docker image with Python, PyFlink, and connector JARs.
 Download the Flink build files:
 
 ```bash
-PREFIX="https://raw.githubusercontent.com/DataTalksClub/data-engineering-zoomcamp/main/07-streaming/workshop"
+PREFIX="https://raw.githubusercontent.com/DataTalksClub/data-engineering-zoomcamp/main/cohorts/2026/07-streaming/workshop"
 
 wget ${PREFIX}/Dockerfile.flink
 wget ${PREFIX}/pyproject.flink.toml
@@ -653,10 +653,10 @@ wget ${PREFIX}/flink-config.yaml
 ```
 
 > If you cloned the repository, these files are already in the
-> `07-streaming/workshop/` directory.
+> `cohorts/2026/07-streaming/workshop/` directory.
 
 You can look at
-[`Dockerfile.flink`](https://github.com/DataTalksClub/data-engineering-zoomcamp/blob/main/07-streaming/workshop/Dockerfile.flink)
+[`Dockerfile.flink`](Dockerfile.flink)
 to see what it does:
 
 - Starts from the official Flink image (`flink:2.2.0-scala_2.12-java17`)
@@ -1284,7 +1284,7 @@ synthetic events with occasional delays to see what happens.
 Download and run the real-time producer:
 
 ```bash
-PREFIX="https://raw.githubusercontent.com/DataTalksClub/data-engineering-zoomcamp/main/07-streaming/workshop"
+PREFIX="https://raw.githubusercontent.com/DataTalksClub/data-engineering-zoomcamp/main/cohorts/2026/07-streaming/workshop"
 wget ${PREFIX}/src/producers/producer_realtime.py -P src/producers/
 ```
 
