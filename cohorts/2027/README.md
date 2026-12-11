@@ -26,10 +26,10 @@
 
 ## Optional Resources & Workshops
 
-* [Batch Processing with Spark](../../06-batch/)
-* [Streaming with Kafka and Flink](../../07-streaming/)
-* [Docker and Terraform](../../01-docker-terraform/)
-* [BigQuery Data Warehousing](../../03-data-warehouse/)
+* [Batch Processing with Spark](../2026/06-batch/)
+* [Streaming with Kafka and Flink](../2026/07-streaming/)
+* [Docker and Terraform](../2026/01-docker-terraform/)
+* [BigQuery Data Warehousing](../2026/03-data-warehouse/)
 
 [**Project**](project.md)
 

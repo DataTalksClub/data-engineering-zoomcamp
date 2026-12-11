@@ -10,10 +10,6 @@ Build a portable, local-first ingestion foundation using 2026 NYC Taxi data, Pyt
 4. [Checking Raw Data](04-checking-raw-data.md) - Validate row counts, schemas, nulls, duplicates, and date ranges before downstream transformations.
 5. [Reproducible Ingestion with Git and uv](05-reproducible-ingestion-with-git-and-uv.md) - Pin Python dependencies with `uv`, structure ingestion scripts cleanly, and version-control the project with Git.
 
-## Optional Resources
-
-* [Previous Docker and Terraform materials](../01-docker-terraform/) - Legacy containerization and cloud provisioning lessons kept available as optional reference material.
-
 ## Previous Cohort Materials
 
 Related material from the previous cohort:

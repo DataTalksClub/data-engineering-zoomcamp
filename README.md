@@ -133,11 +133,7 @@ See the [2027 cohort page](cohorts/2027/) for dates, project deadlines, and coho
 
 ### Optional Resources & Workshops
 
-Separate from the six core modules, the repository preserves optional resources and workshops for deeper exploration:
-
-- Batch processing with Spark: [06-batch/](06-batch/)
-- Streaming with Kafka and Flink (and Iceberg/Polaris): [07-streaming/](07-streaming/)
-- Containerization, Terraform, and cloud warehousing: [01-docker-terraform/](01-docker-terraform/) · [03-data-warehouse/](03-data-warehouse/)
+The earlier modules on batch processing with Spark, streaming with Kafka and Flink, Docker and Terraform, and BigQuery warehousing are kept in the [2026 cohort archive](cohorts/2026/).
 
 ## Final Project
 

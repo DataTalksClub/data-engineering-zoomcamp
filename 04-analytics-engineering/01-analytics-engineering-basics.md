@@ -1,7 +1,6 @@
 ---
 video_url: https://www.youtube.com/watch?v=uF76d5EmdtU
 video_duration_seconds: 434
-prev_url: ../03-data-warehouse/06-deploying-a-machine-learning-model.md
 next_url: 02-what-is-dbt.md
 ---
 # Analytics Engineering Basics
@@ -92,5 +91,5 @@ Kimball's book uses a restaurant analogy to describe how data flows through a wa
 We'll be building exactly this layered structure in our dbt project throughout the module.
 
 <!-- nav:start -->
-[← Previous: Deploying a Machine Learning Model from BigQuery](../03-data-warehouse/06-deploying-a-machine-learning-model.md) · [Next: What is dbt? →](02-what-is-dbt.md)
+[Next: What is dbt? →](02-what-is-dbt.md)
 <!-- nav:end -->

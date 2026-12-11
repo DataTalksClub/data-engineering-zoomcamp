@@ -10,10 +10,6 @@ Explore how analytical storage works under the hood—from columnar Parquet file
 4. [Iceberg Tables and Snapshots](04-iceberg-tables-and-snapshots.md) - Work with Apache Iceberg metadata, ACID commits, time travel via snapshots, and schema evolution.
 5. [Catalogs](05-catalogs.md) - Learn how table catalogs coordinate table discovery, atomic commits, and multi-engine access.
 
-## Optional Resources
-
-* [Previous BigQuery Data Warehouse materials](../03-data-warehouse/) - Legacy BigQuery and GCS lessons kept available as optional reference material.
-
 ## Previous Cohort Materials
 
 Related material from the previous cohort:

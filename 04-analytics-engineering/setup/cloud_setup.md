@@ -10,7 +10,7 @@ This guide walks you through setting up dbt to work with the BigQuery data wareh
 </div>
 
 > [!NOTE]
-> This guide assumes you've completed [Module 3: Data Warehouse](https://github.com/DataTalksClub/data-engineering-zoomcamp/tree/main/03-data-warehouse) where you:
+> This guide assumes you've completed [Module 3: Data Warehouse](https://github.com/DataTalksClub/data-engineering-zoomcamp/tree/main/cohorts/2026/03-data-warehouse) where you:
 > - Created a GCP project and enabled the BigQuery API
 > - Created a service account with BigQuery permissions
 > - Learned how to load data into BigQuery (in the `nytaxi` dataset)

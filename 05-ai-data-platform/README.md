@@ -10,10 +10,6 @@ Build and operate unified local-first data pipelines with [Bruin](https://getbru
 4. [Reviewing and Validating Agent Changes](04-reviewing-and-validating-agent-changes.md) - Verify agent-authored pipeline fixes using `bruin validate`, quality checks, and dry/scoped runs before accepting changes.
 5. [Publishing Trusted Data for AI](05-publishing-trusted-data-for-ai.md) - Expose documented, quality-checked marts and metadata so AI applications and analysts query reliable data.
 
-## Optional Resources
-
-* [Previous Bruin module materials](../05-data-platforms/) - Earlier Bruin core-concept and cloud deployment lessons kept available as reference material.
-
 # Community notes
 
 <details>
