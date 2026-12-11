@@ -5,7 +5,7 @@ from settings import RIDE_SCHEMA, CONSUME_TOPIC_RIDES_CSV, TOPIC_WINDOWED_VENDOR
 
 
 def read_from_kafka(consume_topic: str):
-    # Spark Streaming DataFrame, connect to Kafka topic served at host in bootrap.servers option
+    # Spark Streaming DataFrame, connect to Kafka topic served at host in bootstrap.servers option
     df_stream = spark \
         .readStream \
         .format("kafka") \
