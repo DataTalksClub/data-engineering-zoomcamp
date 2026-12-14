@@ -9,11 +9,17 @@ end_date: "2027-04-12"
 curriculum: current
 homework:
   - module: 01-python-sql-ingestion
+    due_at: "2027-01-25T23:00:00Z"
   - module: 02-workflow-orchestration
+    due_at: "2027-02-01T23:00:00Z"
   - module: 03-warehouses-lakehouses
+    due_at: "2027-02-08T23:00:00Z"
   - module: 04-analytics-engineering
+    due_at: "2027-02-15T23:00:00Z"
   - module: 05-ai-data-platform
+    due_at: "2027-02-22T23:00:00Z"
   - module: 06-shipping-operating-pipelines
+    due_at: "2027-03-01T23:00:00Z"
 review_criteria:
   - cohorts/2027/review_criteria/de-zoomcamp-project.yaml
 projects:
