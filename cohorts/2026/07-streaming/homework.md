@@ -12,12 +12,12 @@ For this homework we will be using Green Taxi Trip data from October 2025:
 
 ## Setup
 
-We'll use the same infrastructure from the [workshop](../../../07-streaming/workshop/).
+We'll use the same infrastructure from the [workshop](workshop/).
 
 Follow the setup instructions: build the Docker image, start the services:
 
 ```bash
-cd 07-streaming/workshop/
+cd cohorts/2026/07-streaming/workshop/
 docker compose build
 docker compose up -d
 ```
@@ -213,7 +213,7 @@ Which hour had the highest total tip amount?
 
 ## Submitting the solutions
 
-- Form for submitting: https://courses.datatalks.club/de-zoomcamp-2026/homework/hw7
+- Form for submitting: https://datatalks.club/courses/de-zoomcamp-2026/homework/hw7
 
 
 ## Learning in public
@@ -223,32 +223,28 @@ Read more about the benefits [here](https://aishippingblog.com/p/benefits-of-lea
 
 ## Example post for LinkedIn
 
-```
-Week 7 of Data Engineering Zoomcamp by @DataTalksClub complete!
-
-Just finished Module 7 - Streaming with PyFlink. Learned how to:
-
-- Set up Redpanda as a Kafka replacement
-- Build Kafka producers and consumers in Python
-- Create tumbling and session windows in Flink
-- Analyze real-time taxi trip data with stream processing
-
-Here's my homework solution: <LINK>
-
-You can sign up here: https://github.com/DataTalksClub/data-engineering-zoomcamp/
-```
+> Week 7 of Data Engineering Zoomcamp by @DataTalksClub complete!
+>
+> Just finished Module 7 - Streaming with PyFlink. Learned how to:
+>
+> - Set up Redpanda as a Kafka replacement
+> - Build Kafka producers and consumers in Python
+> - Create tumbling and session windows in Flink
+> - Analyze real-time taxi trip data with stream processing
+>
+> Here's my homework solution: [LINK]
+>
+> You can sign up here: https://github.com/DataTalksClub/data-engineering-zoomcamp/
 
 ## Example post for Twitter/X
 
-```
-Module 7 of Data Engineering Zoomcamp done!
-
-- Kafka producers and consumers
-- PyFlink tumbling and session windows
-- Real-time taxi data analysis
-- Redpanda as Kafka replacement
-
-My solution: <LINK>
-
-Free course by @DataTalksClub: https://github.com/DataTalksClub/data-engineering-zoomcamp/
-```
+> Module 7 of Data Engineering Zoomcamp done!
+>
+> - Kafka producers and consumers
+> - PyFlink tumbling and session windows
+> - Real-time taxi data analysis
+> - Redpanda as Kafka replacement
+>
+> My solution: [LINK]
+>
+> Free course by @DataTalksClub: https://github.com/DataTalksClub/data-engineering-zoomcamp/

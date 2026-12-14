@@ -181,6 +181,6 @@ Now we have the data in the Kafka stream. It's time to process it.
 
 ## Submitting the solutions
 
-- Form for submitting: https://courses.datatalks.club/de-zoomcamp-2025/homework/hw6
+- Form for submitting: https://datatalks.club/courses/de-zoomcamp-2025/homework/hw6
 - Deadline: See the website
 

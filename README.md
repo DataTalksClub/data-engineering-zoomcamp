@@ -1,5 +1,5 @@
 <h1 align="center">
-    Data Engineering Zoomcamp: A Free 9-Week Course on Data Engineering Fundamentals
+    Data Engineering Zoomcamp: A Free 12-Week Course on Data Engineering Fundamentals
 </h1>
 
 <p align="center">
@@ -7,7 +7,7 @@ Master the fundamentals of data engineering by building an end-to-end data pipel
 </p>
 
 <p align="center">
-<a href="https://courses.datatalks.club/register/de-zoomcamp/"><img src="https://user-images.githubusercontent.com/875246/185755203-17945fd1-6b64-46f2-8377-1011dcb1a444.png" height="50" /></a>
+<a href="https://datatalks.club/courses/de-zoomcamp#register"><img src="https://user-images.githubusercontent.com/875246/185755203-17945fd1-6b64-46f2-8377-1011dcb1a444.png" height="50" /></a>
 </p>
 
 <p align="center">
@@ -30,14 +30,14 @@ Master the fundamentals of data engineering by building an end-to-end data pipel
 | Course materials | [GitHub repository](https://github.com/DataTalksClub/data-engineering-zoomcamp) |
 | Video lectures | [YouTube playlist](https://www.youtube.com/playlist?list=PL3MmuxUbc_hJed7dXYoJw8DoCuVHhGEQb) |
 | Documentation | [Zoomcamp Logistics](https://datatalks.club/docs/courses/zoomcamp-logistics/) · [Data Engineering Zoomcamp](https://datatalks.club/docs/courses/data-engineering-zoomcamp/) |
-| Course platform (deadlines, homework) | [courses.datatalks.club](https://courses.datatalks.club/) |
+| Course platform (deadlines, homework) | [datatalks.club/courses](https://datatalks.club/courses) |
 | Slack channel | [#course-data-engineering](https://app.slack.com/client/T01ATQK62F8/C01FABYF2RG) |
 | Announcements | [Telegram](https://t.me/dezoomcamp) |
 | FAQ | [FAQ document](https://datatalks.club/faq/data-engineering-zoomcamp.html) |
 
 ## About the Course
 
-This free 9-week course teaches the fundamentals of data engineering by building an end-to-end data pipeline from scratch. It consists of structured modules, hands-on workshops, and a final project, giving you practical experience with industry-standard tools and best practices.
+This free 12-week course teaches the fundamentals of data engineering by building an end-to-end data pipeline from scratch. It consists of structured modules, hands-on workshops, and a final project, giving you practical experience with industry-standard tools and best practices.
 
 ## Who Should Join
 
@@ -66,7 +66,7 @@ There are two ways to follow the course: live and self-paced.
 | Peer Review | ✅ Yes | ❌ No |
 | Certificate | ✅ Yes | ❌ No |
 | Cost | Free | Free |
-| Register | [Sign up here](https://courses.datatalks.club/register/de-zoomcamp/) | Just start learning! |
+| Register | [Sign up here](https://datatalks.club/courses/de-zoomcamp#register) | Just start learning! |
 
 > [!IMPORTANT]
 > "Live cohort" does not mean live classes. All lectures are pre-recorded. "Live" means working alongside others with deadlines, scored homework, a leaderboard, peer review, and a certificate at the end.
@@ -79,54 +79,61 @@ Self-paced steps:
 
 ## 2027 Syllabus
 
-See the [2027 cohort page](cohorts/2027/) for homework and project links.
+See the [2027 cohort page](cohorts/2027/) for dates, project deadlines, and cohort details.
 
 [View the 2027 course diagram](images/architecture/data-engineering-zoomcamp-2027-course-plan.png).
 
-### [Module 1: Containerization and Infrastructure as Code](01-docker-terraform/)
+### [Module 1: Python, SQL, and Ingestion](01-python-sql-ingestion/)
 
-- Introduction to GCP
-- Docker and Docker Compose
-- Running PostgreSQL with Docker
-- Infrastructure setup with Terraform
-- Homework
+- Ingesting NYC Taxi Data with Python and DuckDB
+- SQL Joins, Aggregations, and Window Functions
+- Loading an API Source
+- Checking Raw Data
+- Reproducible Ingestion with Git and uv
 
 ### [Module 2: Workflow Orchestration](02-workflow-orchestration/)
 
-- Data Lakes and Workflow Orchestration
-- Scheduling, backfills, and monitoring
-- Build a data pipeline with an orchestrator of your choice
+- Tasks, Dependencies, and Schedules
+- Scheduling the Taxi Pipeline
+- Retries and Safe Reruns
+- Backfilling a Missing Month
+- Debugging a Failed Run
 
-### [Module 3: Data Warehousing](03-data-warehouse/)
+### [Module 3: Warehouses and Lakehouses](03-warehouses-lakehouses/)
 
-- Introduction to BigQuery
-- Partitioning, clustering, and best practices
-- Machine learning in BigQuery
+- Warehouses, Lakes, and Lakehouses
+- Querying Parquet and Reading Query Plans
+- Object Storage, Access, and Cost
+- Iceberg Tables and Snapshots
+- Catalogs
 
 ### [Module 4: Analytics Engineering](04-analytics-engineering/)
 
-- Analytics Engineering and Data Modeling
-- dbt (data build tool) with DuckDB & BigQuery
-- Testing, documentation, and deployment
+- Setting Up dbt Core and DuckDB
+- Facts, Dimensions, and Grain
+- Sources, Staging, and Data Marts
+- Incremental Models and Source Freshness
+- Data Quality and Model Contracts
+- Guardrails for AI-Assisted dbt Changes
 
-### [Module 5: Agentic Data Platforms](05-data-platforms/)
+### [Module 5: AI Data Platform](05-ai-data-platform/)
 
-- Building end-to-end data pipelines with Bruin
-- Data ingestion, transformation, and quality
-- Using AI agents to work with data pipelines
-- Deploying pipelines to the cloud
+- Building a Pipeline with Bruin
+- Assets and Lineage
+- Diagnosing a Failed Run with an AI Agent
+- Reviewing and Validating Agent Changes
+- Publishing Trusted Data for AI
 
-### [Module 6: Batch Processing](06-batch/)
+### [Module 6: Shipping and Operating Data Pipelines](06-shipping-operating-pipelines/)
 
-- Introduction to Apache Spark
-- DataFrames and SQL
-- Internals of GroupBy and Joins
+- Packaging a Job with Docker
+- Testing a Pull Request in CI
+- Deploying a Scheduled Job
+- Monitoring and Recovering a Failed Run
 
-### [Module 7: Streaming](07-streaming/)
+### Optional Resources & Workshops
 
-- Introduction to Kafka
-- Kafka Streams and KSQL
-- Schema management with Avro
+The earlier modules on batch processing with Spark, streaming with Kafka and Flink, Docker and Terraform, and BigQuery warehousing are kept in the [2026 cohort archive](cohorts/2026/).
 
 ## Final Project
 
@@ -144,13 +151,13 @@ Certificates are awarded to learners who complete the final project during a liv
 
 - [Alexey Grigorev](https://linkedin.com/in/agrigorev)
 - [Michael Shoemaker](https://www.linkedin.com/in/michaelshoemaker1/)
-- [Will Russell](https://www.linkedin.com/in/wrussell1999/)
-- [Anna Geller](https://www.linkedin.com/in/anna-geller-12a86811a/)
 - [Juan Manuel Perafan](https://www.linkedin.com/in/jmperafan/)
 - [Arsalan Noorafkan](https://www.linkedin.com/in/arsalan0/)
 
 Past instructors:
 
+- [Will Russell](https://www.linkedin.com/in/wrussell1999/)
+- [Anna Geller](https://www.linkedin.com/in/anna-geller-12a86811a/)
 - [Victoria Perez Mola](https://www.linkedin.com/in/victoriaperezmola/)
 - [Ankush Khanna](https://linkedin.com/in/ankushkhanna2)
 - [Sejal Vaidya](https://www.linkedin.com/in/vaidyasejal/)
@@ -247,3 +254,25 @@ A: Yes, you can start anytime. Certificates require completing the final project
 All the activity at DataTalks.Club mainly happens on [Slack](https://datatalks.club/slack.html). We post updates there and discuss different aspects of data, career questions, and more.
 
 At DataTalks.Club, we organize online events, community activities, and free courses. You can learn more about what we do at [DataTalks.Club docs](https://datatalks.club/docs/general/).
+
+## Previous Cohort Materials
+
+Related material from the previous cohort:
+
+- [2026 archived Introduction and Prerequisites module][archived-module-1]
+- [2026 archived Workflow Orchestration module][archived-module-2]
+- [2026 archived Data Warehouse module][archived-module-3]
+- [2026 archived Analytics Engineering module][archived-module-4]
+- [2026 archived Data Platforms module][archived-module-5]
+- [2026 archived Batch Processing module][archived-module-6]
+- [2026 archived Stream Processing module][archived-module-7]
+
+[archived-module-1]: cohorts/2026/01-docker-terraform/README.md
+[archived-module-2]: cohorts/2026/02-workflow-orchestration/README.md
+[archived-module-3]: cohorts/2026/03-data-warehouse/README.md
+[archived-module-4]: cohorts/2026/04-analytics-engineering/README.md
+[archived-module-5]: cohorts/2026/05-data-platforms/README.md
+[archived-module-6]: cohorts/2026/06-batch/README.md
+[archived-module-7]: cohorts/2026/07-streaming/README.md
+
+For links that use the original folder layout, see the [2026 repository snapshot](https://github.com/DataTalksClub/data-engineering-zoomcamp/tree/a66ad5da2598d7ac147b37eec29632c93f4b1d9d).

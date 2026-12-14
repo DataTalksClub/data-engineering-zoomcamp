@@ -1,0 +1,20 @@
+schema_version: 2
+content_id: 82e17ffa-fff7-4cd1-adaf-7f32d531a5a6
+title: "AI Data Platform"
+summary: "Build unified data pipelines with Bruin, track asset lineage, diagnose failures with AI agents, validate agent-proposed changes, and publish trusted data for AI consumers."
+units:
+  - content_id: 743812e8-e479-4c18-b849-c2767b85c671
+    title: "Building a Pipeline with Bruin"
+    path: 01-building-a-pipeline-with-bruin.md
+  - content_id: 4437cf1d-fd79-4e6f-ac4c-a268e9ee9602
+    title: "Assets and Lineage"
+    path: 02-assets-and-lineage.md
+  - content_id: 9a8ec019-aac4-43be-bfc9-6e857ad317d4
+    title: "Diagnosing a Failed Run with an AI Agent"
+    path: 03-diagnosing-a-failed-run-with-an-ai-agent.md
+  - content_id: d1f21db4-2d01-4bf7-9ad2-876a294f1c91
+    title: "Reviewing and Validating Agent Changes"
+    path: 04-reviewing-and-validating-agent-changes.md
+  - content_id: ff45e45f-b44f-4b15-920d-e0a58cec089c
+    title: "Publishing Trusted Data for AI"
+    path: 05-publishing-trusted-data-for-ai.md

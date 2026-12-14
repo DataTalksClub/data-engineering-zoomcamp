@@ -1,6 +1,3 @@
----
-prev_url: ../01-docker-terraform/13-gcp-overview.md
----
 # What is Workflow Orchestration?
 
 Think of a music orchestra. There's a variety of different instruments. Some more than others, all with different roles when it comes to playing music. To make sure they all come together at the right time, they follow a conductor who helps the orchestra to play together.
@@ -17,6 +14,3 @@ In data engineering, you often need to move data from one place, to another, som
 
 In this module, you will build a data pipeline with an orchestrator of your choice. Start by identifying the tasks, the order in which they need to run, and the schedule or event that should trigger the workflow.
 
-<!-- nav:start -->
-[← Previous: GCP Overview](../01-docker-terraform/13-gcp-overview.md)
-<!-- nav:end -->

@@ -7,7 +7,7 @@ replacement for Kafka.
 
 Ensure you have the following set up (if you had done the previous homework and the module):
 
-- Docker (see [module 1](https://github.com/DataTalksClub/data-engineering-zoomcamp/tree/main/01-docker-terraform))
+- Docker (see [module 1](../../2026/01-docker-terraform/))
 - PySpark (see [module 5](https://github.com/DataTalksClub/data-engineering-zoomcamp/tree/main/05-batch/setup))
 
 For this homework we will be using the files from Module 5 homework:
@@ -308,7 +308,7 @@ Write the most popular destination, your answer should be *either* the zone ID o
 
 ## Submitting the solutions
 
-* Form for submitting: https://courses.datatalks.club/de-zoomcamp-2024/homework/hw6
+* Form for submitting: https://datatalks.club/courses/de-zoomcamp-2024/homework/hw6
 
 
 ## Solution

@@ -22,19 +22,25 @@ cohorts:
     content: cohorts/2022
     legacy: true
 description: |
-  Data Engineering Zoomcamp is a free, intensive course that takes you from data engineering fundamentals to building production-grade data pipelines with industry-standard tools. No previous data engineering experience is required.
+  Data Engineering Zoomcamp is a free course that takes you from data engineering basics to building your own data pipelines. You don't need previous data engineering experience.
 
-  The course runs for ten weeks: seven weeks of modules covering containerization and infrastructure as code, workflow orchestration, data warehousing, analytics engineering, agentic data platforms, batch processing, and streaming, followed by three weeks for a final project. Each module has video lectures, reading material, and a homework assignment.
-outcome: Build production-grade data pipelines with industry-standard tools, starting from data engineering fundamentals.
-starting_point: You are new to data engineering and want to understand how production data pipelines fit together.
+  The course runs for twelve weeks. You start with Python and SQL, ingestion, and workflow orchestration. Then you move on to warehouses and lakehouses, analytics engineering, AI data platforms, and running pipelines in production.
+
+  You get two attempts to submit the final project, with a week of peer review after each one. You can also take optional workshops on Spark, streaming with Kafka and Flink, Iceberg/Polaris, and Terraform/cloud.
+outcome: Learn data engineering from scratch and build pipelines that move data from sources to a warehouse.
+starting_point: You're new to data engineering and want to understand how production data pipelines fit together.
+project_summary: |-
+  By the end of the course you build your own end-to-end data pipeline. Pick a dataset that interests you, any except the NYC taxi data used in the modules. Load it into a data lake in batch or as a stream, move it into a data warehouse and transform it there. Then show the results on a dashboard with at least two tiles. You can use the tools from the course or alternatives you prefer.
+
+  Other participants score your project on seven criteria. They check the problem description, the cloud setup and infrastructure as code, and data ingestion. They also check the data warehouse, the transformations, the dashboard and how easy the project is to reproduce. To complete the project, you also review three of your peers' projects. You get two attempts: if you miss the first deadline or don't pass, submit again in the second.
 prerequisites: You can write Python and SQL, use the command line, and have some Docker familiarity.
 progression:
-  - heading: I can write code, but the pipeline is still a black box
-    description: I want to understand how data moves from a source into a dependable analytical system.
-  - heading: I connect every stage of the data journey
-    description: I practice ingestion, orchestration, warehousing, analytics engineering, batch processing, and streaming.
-  - heading: I ship a production-grade data pipeline
-    description: I bring the tools together in a final project that takes data from ingestion to useful output.
+  - heading: Start with basic coding skills
+    description: You can write code but haven't built a data pipeline from source to warehouse.
+  - heading: Practice ingestion, orchestration, warehouses and analytics engineering
+    description: In six modules you go from Python and SQL to warehouses, lakehouses, analytics engineering, and AI data platforms.
+  - heading: Finish with a data pipeline from source to dashboard
+    description: You build a final project that takes data from ingestion to a dashboard.
 urls:
   repository: https://github.com/DataTalksClub/data-engineering-zoomcamp
   docs: https://datatalks.club/docs/courses/data-engineering-zoomcamp/
@@ -46,10 +52,6 @@ instructors:
     url: https://linkedin.com/in/agrigorev
   - name: Michael Shoemaker
     url: https://www.linkedin.com/in/michaelshoemaker1/
-  - name: Will Russell
-    url: https://www.linkedin.com/in/wrussell1999/
-  - name: Anna Geller
-    url: https://www.linkedin.com/in/anna-geller-12a86811a/
   - name: Juan Manuel Perafan
     url: https://www.linkedin.com/in/jmperafan/
   - name: Arsalan Noorafkan

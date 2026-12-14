@@ -184,7 +184,7 @@ We challenge you to try out the different methods explored in the workshop when 
 
 ## Submitting the solutions
 
-- Form for submitting: https://courses.datatalks.club/de-zoomcamp-2026/homework/dlt
+- Form for submitting: https://datatalks.club/courses/de-zoomcamp-2026/homework/dlt
 - Deadline: See the website
 
 ## Tips
@@ -202,36 +202,32 @@ Read more about the benefits [here](https://aishippingblog.com/p/benefits-of-lea
 
 ### Example post for LinkedIn
 
-```
-🚀 dlt Workshop of Data Engineering Zoomcamp by @DataTalksClub complete!
-
-Just finished the Data Ingestion workshop with @dltHub. Learned how to:
-
-✅ Build REST API data pipelines with dlt
-✅ Use AI-assisted development with dlt MCP Server
-✅ Load paginated API data into DuckDB
-✅ Inspect pipeline data with dlt Dashboard and marimo notebooks
-
-Built a full NYC taxi data pipeline from a custom API - AI-assisted data engineering is the future!
-
-Here's my homework solution: <LINK>
-
-Following along with this amazing free course - who else is learning data engineering?
-
-You can sign up here: https://github.com/DataTalksClub/data-engineering-zoomcamp/
-```
+> 🚀 dlt Workshop of Data Engineering Zoomcamp by @DataTalksClub complete!
+>
+> Just finished the Data Ingestion workshop with @dltHub. Learned how to:
+>
+> ✅ Build REST API data pipelines with dlt\
+> ✅ Use AI-assisted development with dlt MCP Server\
+> ✅ Load paginated API data into DuckDB\
+> ✅ Inspect pipeline data with dlt Dashboard and marimo notebooks
+>
+> Built a full NYC taxi data pipeline from a custom API - AI-assisted data engineering is the future!
+>
+> Here's my homework solution: [LINK]
+>
+> Following along with this amazing free course - who else is learning data engineering?
+>
+> You can sign up here: https://github.com/DataTalksClub/data-engineering-zoomcamp/
 
 ### Example post for Twitter/X
 
-```
-🔄 dlt Workshop of Data Engineering Zoomcamp done!
-
-- REST API pipelines with @dltHub
-- AI-assisted pipeline building
-- DuckDB as local data warehouse
-- dlt Dashboard & marimo notebooks
-
-My solution: <LINK>
-
-Free course by @DataTalksClub: https://github.com/DataTalksClub/data-engineering-zoomcamp/
-```
+> 🔄 dlt Workshop of Data Engineering Zoomcamp done!
+>
+> - REST API pipelines with @dltHub
+> - AI-assisted pipeline building
+> - DuckDB as local data warehouse
+> - dlt Dashboard & marimo notebooks
+>
+> My solution: [LINK]
+>
+> Free course by @DataTalksClub: https://github.com/DataTalksClub/data-engineering-zoomcamp/

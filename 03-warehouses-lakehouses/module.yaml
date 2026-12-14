@@ -1,0 +1,20 @@
+schema_version: 2
+content_id: d55744bc-2b1e-4093-b628-c685784785d8
+title: "Warehouses and Lakehouses"
+summary: "Understand analytical storage architectures, query Parquet efficiently, manage object storage access and cost, and work with Iceberg tables, snapshots, and catalogs."
+units:
+  - content_id: d92cc9d1-0279-4e75-ad4c-320305627c8c
+    title: "Warehouses, Lakes, and Lakehouses"
+    path: 01-warehouses-lakes-and-lakehouses.md
+  - content_id: 04343d73-7fbc-419f-9dbe-6c05768b1368
+    title: "Querying Parquet and Reading Query Plans"
+    path: 02-querying-parquet-and-reading-query-plans.md
+  - content_id: 6b4ec686-3a0b-41da-9fe1-57559f3ff4c4
+    title: "Object Storage, Access, and Cost"
+    path: 03-object-storage-access-and-cost.md
+  - content_id: a5b0f587-50af-43d0-82fb-50c8434a6ea1
+    title: "Iceberg Tables and Snapshots"
+    path: 04-iceberg-tables-and-snapshots.md
+  - content_id: 5ec8e64f-3e9d-4a1b-a88a-90cec3767668
+    title: "Catalogs"
+    path: 05-catalogs.md

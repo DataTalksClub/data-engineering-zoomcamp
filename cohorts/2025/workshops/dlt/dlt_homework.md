@@ -145,7 +145,7 @@ What is the average trip duration?
 
 ## **Submitting the solutions**
 
-* Form for submitting: https://courses.datatalks.club/de-zoomcamp-2025/homework/workshop1
+* Form for submitting: https://datatalks.club/courses/de-zoomcamp-2025/homework/workshop1
 
 ## **Solution**
 

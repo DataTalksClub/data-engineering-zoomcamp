@@ -1,8 +1,20 @@
 schema_version: 2
 content_id: 2e4456c8-9215-461c-ba70-69648f6f99e8
 title: "Workflow Orchestration"
-summary: "Build and monitor scheduled ETL and ELT workflows, including dependencies and backfills."
+summary: "Build, schedule, retry, backfill, and debug local-first data workflows using an orchestrator of your choice."
 units:
-  - content_id: 438f15e4-0529-465e-a08a-b8d17a03bcd1
-    title: "What is Workflow Orchestration?"
-    path: 01-what-is-workflow-orchestration.md
+  - content_id: e1ac022b-ff6c-40a5-b373-122f4bbcc110
+    title: "Tasks, Dependencies, and Schedules"
+    path: 01-tasks-dependencies-and-schedules.md
+  - content_id: e0eb7c04-b73c-4b6f-b1cb-383c2add1adb
+    title: "Scheduling the Taxi Pipeline"
+    path: 02-scheduling-the-taxi-pipeline.md
+  - content_id: 1c940a04-40d8-4e75-bb0c-bcb316c24b09
+    title: "Retries and Safe Reruns"
+    path: 03-retries-and-safe-reruns.md
+  - content_id: 82a4d3d4-9a3b-49a1-b454-b92cf88c7e2d
+    title: "Backfilling a Missing Month"
+    path: 04-backfilling-a-missing-month.md
+  - content_id: df078078-55cf-4da8-bee6-42b90d65bab9
+    title: "Debugging a Failed Run"
+    path: 05-debugging-a-failed-run.md

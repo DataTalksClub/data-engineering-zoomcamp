@@ -7,7 +7,7 @@ In this homework, we'll use Bruin to build a complete data pipeline, from ingest
 1. Install Bruin CLI: `curl -LsSf https://getbruin.com/install/cli | sh`
 2. Initialize the zoomcamp template: `bruin init zoomcamp my-pipeline`
 3. Configure your `.bruin.yml` with a DuckDB connection
-4. Follow the tutorial in the [main module README](../../../05-data-platforms/)
+4. Follow the tutorial in the [main module README](./)
 
 After completing the setup, you should have a working NYC taxi data pipeline.
 
@@ -103,7 +103,7 @@ You're running a Bruin pipeline for the first time on a new DuckDB database. Wha
 
 ## Submitting the solutions
 
-- Form for submitting: <https://courses.datatalks.club/de-zoomcamp-2026/homework/hw5>
+- Form for submitting: <https://datatalks.club/courses/de-zoomcamp-2026/homework/hw5>
 
 =======
 
@@ -115,37 +115,33 @@ Read more about the benefits [here](https://aishippingblog.com/p/benefits-of-lea
 
 ### Example post for LinkedIn
 
-```
-🚀 Week 5 of Data Engineering Zoomcamp by @DataTalksClub complete!
-
-Just finished Module 5 - Data Platforms with Bruin. Learned how to:
-
-✅ Build end-to-end ELT pipelines with Bruin
-✅ Configure environments and connections
-✅ Use materialization strategies for incremental processing
-✅ Add data quality checks to ensure data integrity
-✅ Deploy pipelines from local to cloud (BigQuery)
-
-Modern data platforms in a single CLI tool - no vendor lock-in!
-
-Here's my homework solution: <LINK>
-
-Following along with this amazing free course - who else is learning data engineering?
-
-You can sign up here: https://github.com/DataTalksClub/data-engineering-zoomcamp/
-```
+> 🚀 Week 5 of Data Engineering Zoomcamp by @DataTalksClub complete!
+>
+> Just finished Module 5 - Data Platforms with Bruin. Learned how to:
+>
+> ✅ Build end-to-end ELT pipelines with Bruin\
+> ✅ Configure environments and connections\
+> ✅ Use materialization strategies for incremental processing\
+> ✅ Add data quality checks to ensure data integrity\
+> ✅ Deploy pipelines from local to cloud (BigQuery)
+>
+> Modern data platforms in a single CLI tool - no vendor lock-in!
+>
+> Here's my homework solution: [LINK]
+>
+> Following along with this amazing free course - who else is learning data engineering?
+>
+> You can sign up here: https://github.com/DataTalksClub/data-engineering-zoomcamp/
 
 ### Example post for Twitter/X
 
-```
-📊 Module 5 of Data Engineering Zoomcamp done!
-
-- Data Platforms with Bruin
-- End-to-end ELT pipelines
-- Data quality & lineage
-- Deployment to BigQuery
-
-My solution: <LINK>
-
-Free course by @DataTalksClub: https://github.com/DataTalksClub/data-engineering-zoomcamp/
-```
+> 📊 Module 5 of Data Engineering Zoomcamp done!
+>
+> - Data Platforms with Bruin
+> - End-to-end ELT pipelines
+> - Data quality & lineage
+> - Deployment to BigQuery
+>
+> My solution: [LINK]
+>
+> Free course by @DataTalksClub: https://github.com/DataTalksClub/data-engineering-zoomcamp/

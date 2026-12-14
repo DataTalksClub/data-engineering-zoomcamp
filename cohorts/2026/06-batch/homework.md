@@ -19,7 +19,7 @@ wget https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-11.par
 What's the output?
 
 > [!NOTE]
-> To install PySpark follow this [guide](https://github.com/DataTalksClub/data-engineering-zoomcamp/blob/main/06-batch/setup/)
+> To install PySpark follow this [guide](setup/)
 
 
 ## Question 2: Yellow November 2025
@@ -88,7 +88,7 @@ If multiple answers are correct, select any
 
 ## Submitting the solutions
 
-- Form for submitting: https://courses.datatalks.club/de-zoomcamp-2026/homework/hw6
+- Form for submitting: https://datatalks.club/courses/de-zoomcamp-2026/homework/hw6
 - Deadline: See the website
 
 
@@ -100,37 +100,33 @@ Read more about the benefits [here](https://aishippingblog.com/p/benefits-of-lea
 
 ### Example post for LinkedIn
 
-```
-🚀 Week 6 of Data Engineering Zoomcamp by @DataTalksClub complete!
-
-Just finished Module 6 - Batch Processing with Spark. Learned how to:
-
-✅ Set up PySpark and create Spark sessions
-✅ Read and process Parquet files at scale
-✅ Repartition data for optimal performance
-✅ Analyze millions of taxi trips with DataFrames
-✅ Use Spark UI for monitoring jobs
-
-Processing 4M+ taxi trips with Spark - distributed computing is powerful! 💪
-
-Here's my homework solution: <LINK>
-
-Following along with this amazing free course - who else is learning data engineering?
-
-You can sign up here: https://github.com/DataTalksClub/data-engineering-zoomcamp/
-```
+> 🚀 Week 6 of Data Engineering Zoomcamp by @DataTalksClub complete!
+>
+> Just finished Module 6 - Batch Processing with Spark. Learned how to:
+>
+> ✅ Set up PySpark and create Spark sessions\
+> ✅ Read and process Parquet files at scale\
+> ✅ Repartition data for optimal performance\
+> ✅ Analyze millions of taxi trips with DataFrames\
+> ✅ Use Spark UI for monitoring jobs
+>
+> Processing 4M+ taxi trips with Spark - distributed computing is powerful! 💪
+>
+> Here's my homework solution: [LINK]
+>
+> Following along with this amazing free course - who else is learning data engineering?
+>
+> You can sign up here: https://github.com/DataTalksClub/data-engineering-zoomcamp/
 
 ### Example post for Twitter/X
 
-```
-⚡ Module 6 of Data Engineering Zoomcamp done!
-
-- Batch processing with Spark 🔥
-- PySpark & DataFrames
-- Parquet file optimization
-- Spark UI on port 4040
-
-My solution: <LINK>
-
-Free course by @DataTalksClub: https://github.com/DataTalksClub/data-engineering-zoomcamp/
-```
+> ⚡ Module 6 of Data Engineering Zoomcamp done!
+>
+> - Batch processing with Spark 🔥
+> - PySpark & DataFrames
+> - Parquet file optimization
+> - Spark UI on port 4040
+>
+> My solution: [LINK]
+>
+> Free course by @DataTalksClub: https://github.com/DataTalksClub/data-engineering-zoomcamp/

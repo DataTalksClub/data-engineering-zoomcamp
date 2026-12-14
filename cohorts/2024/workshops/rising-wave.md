@@ -166,7 +166,7 @@ Options:
 
 ## Submitting the solutions
 
-- Form for submitting: https://courses.datatalks.club/de-zoomcamp-2024/homework/workshop2
+- Form for submitting: https://datatalks.club/courses/de-zoomcamp-2024/homework/workshop2
 - Deadline: 11 March (Monday), 23:00 CET 
 
 ## Rewards 🥳
