@@ -1,6 +1,6 @@
 schema_version: 2
 content_id: 8d1167f2-8637-4877-aa67-f973d9b06071
-title: "Python, SQL, and Ingestion"
+title: "Building Data Pipelines"
 summary: "Ingest 2026 NYC Taxi data locally with Python and DuckDB, write analytical SQL, load API sources, validate raw data, and manage reproducible environments with Git and uv."
 units:
   - content_id: 18d64b29-1878-4ecf-b34d-4d3154224c50

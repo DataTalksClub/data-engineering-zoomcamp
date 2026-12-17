@@ -83,7 +83,7 @@ See the [2027 cohort page](cohorts/2027/) for dates, project deadlines, and coho
 
 [View the 2027 course diagram](images/architecture/data-engineering-zoomcamp-2027-course-plan.png).
 
-### [Module 1: Python, SQL, and Ingestion](01-python-sql-ingestion/)
+### [Module 1: Building Data Pipelines](01-python-sql-ingestion/)
 
 - Ingesting NYC Taxi Data with Python and DuckDB
 - SQL Joins, Aggregations, and Window Functions

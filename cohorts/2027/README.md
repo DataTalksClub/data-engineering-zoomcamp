@@ -12,7 +12,7 @@
 * [Course Playlist](https://www.youtube.com/playlist?list=PL3MmuxUbc_hJed7dXYoJw8DoCuVHhGEQb)
 
 
-[**Module 1: Python, SQL, and Ingestion**](../../01-python-sql-ingestion/) — homework coming
+[**Module 1: Building Data Pipelines**](../../01-python-sql-ingestion/) — homework coming
 
 [**Module 2: Workflow Orchestration**](../../02-workflow-orchestration/) — homework coming
 
