@@ -125,7 +125,7 @@ CLI commands for interacting with your Bruin project: `bruin run`, `bruin valida
 
 # Homework
 
-* [2026 Homework](../cohorts/2026/05-data-platforms/homework.md)
+* [2026 Homework](homework.md)
 
 # Community notes
 
