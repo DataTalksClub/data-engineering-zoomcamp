@@ -82,6 +82,6 @@ COPY pipeline.py pipeline.py
 ENTRYPOINT ["uv", "run", "python", "pipeline.py"]
 ```
 
-If `uv sync --locked` fails with exit code 2 because the lockfile is out of date, run `uv lock` in the project directory and rebuild the image.
+If `uv sync --locked` says the lockfile needs to be updated, run `uv lock` in the project directory and rebuild the image. If Docker only shows an exit code such as 2, check the uv output above it for the lockfile message.
 
 **[↑ Up](README.md)** | **[← Previous](02-virtual-environment.md)** | **[Next →](04-postgres-docker.md)**

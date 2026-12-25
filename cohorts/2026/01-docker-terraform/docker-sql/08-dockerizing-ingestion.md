@@ -41,7 +41,7 @@ cd pipeline
 docker build -t taxi_ingest:v001 .
 ```
 
-To build the archived reference as-is, run the same command from [`pipeline/`](pipeline/), which includes `uv.lock`. See [lockfile troubleshooting](03-dockerizing-pipeline.md#dockerfile-with-uv) if `uv sync --locked` exits with code 2.
+To build the archived reference as-is, run the same command from [`pipeline/`](pipeline/), which includes `uv.lock`. If uv reports a stale lockfile, see [lockfile troubleshooting](03-dockerizing-pipeline.md#dockerfile-with-uv).
 
 ## Run the Containerized Ingestion
 
