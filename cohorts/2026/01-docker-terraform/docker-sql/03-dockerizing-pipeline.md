@@ -55,12 +55,14 @@ You should get the same output you did when you ran the pipeline script by itsel
 
 What about uv? Let's use it instead of using pip:
 
+Use the `pyproject.toml`, `uv.lock`, and `.python-version` from the project you created in the previous lesson. Run `docker build -t test:pandas .` again from that directory after updating the Dockerfile.
+
 ```dockerfile
 # Start with slim Python 3.13 image
 FROM python:3.13.10-slim
 
 # Copy uv binary from official uv image (multi-stage build pattern)
-COPY --from=ghcr.io/astral-sh/uv:latest /uv /bin/
+COPY --from=ghcr.io/astral-sh/uv:0.10.11 /uv /bin/
 
 # Set working directory
 WORKDIR /app
@@ -79,5 +81,7 @@ COPY pipeline.py pipeline.py
 # Set entry point
 ENTRYPOINT ["uv", "run", "python", "pipeline.py"]
 ```
+
+If `uv sync --locked` fails with exit code 2 because the lockfile is out of date, run `uv lock` in the project directory and rebuild the image.
 
 **[↑ Up](README.md)** | **[← Previous](02-virtual-environment.md)** | **[Next →](04-postgres-docker.md)**
