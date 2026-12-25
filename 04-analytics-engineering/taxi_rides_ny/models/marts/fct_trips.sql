@@ -56,6 +56,7 @@ left join {{ ref('dim_zones') }} as dz
     on trips.dropoff_location_id = dz.location_id
 
 {% if is_incremental() %}
-  -- Only process new trips based on pickup datetime
+  -- An empty target has no watermark, so the first batch must still load.
   where trips.pickup_datetime > (select max(pickup_datetime) from {{ this }})
+     or not exists (select 1 from {{ this }})
 {% endif %}
