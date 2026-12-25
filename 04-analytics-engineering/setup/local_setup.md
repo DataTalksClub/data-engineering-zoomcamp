@@ -24,18 +24,19 @@ This guide walks you through setting up a local analytics engineering environmen
 DuckDB is a fast, in-process SQL database that works great for local analytics workloads. To install DuckDB, follow the instruction on the [official site](https://duckdb.org/docs/installation) for your specific operating system.
 
 > [!TIP]
-> *You can install DuckDB in two ways. You can install the CLI or install the client API for your favorite programming language (in the case of Python, you can use `pip install duckdb`). I personally prefer installing the CLI, but either way is fine.*
+> *Install the DuckDB CLI if you want to run SQL from the terminal. The next step installs the Python client used by the ingestion script.*
 
-## Step 2: Install dbt
+## Step 2: Install dbt and the ingestion script dependencies
 
 ```bash
-pip install dbt-duckdb
+pip install dbt-duckdb==1.12.0 duckdb==2.0.1 requests==2.34.2
 ```
 
 This installs:
 
 * `dbt-core`: The core dbt framework
 * `dbt-duckdb`: The DuckDB adapter for dbt
+* `duckdb` and `requests`: The Python packages used by the ingestion script below
 
 ## Step 3: Configure dbt Profile
 
