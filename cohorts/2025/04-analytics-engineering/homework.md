@@ -159,7 +159,7 @@ Considering the YoY Growth in 2020, which were the yearly quarters with the best
 
 1. Create a new model `fct_taxi_trips_monthly_fare_p95.sql`
 2. Filter out invalid entries (`fare_amount > 0`, `trip_distance > 0`, and `payment_type_description in ('Cash', 'Credit card')`)
-3. Compute the **continous percentile** of `fare_amount` partitioning by service_type, year and and month
+3. Compute the **continuous percentile** of `fare_amount` partitioning by service_type, year and and month
 
 Now, what are the values of `p97`, `p95`, `p90` for Green Taxi and Yellow Taxi, in April 2020?
 
@@ -180,7 +180,7 @@ Prerequisites:
 Now...
 1. Create a new model `fct_fhv_monthly_zone_traveltime_p90.sql`
 2. For each record in `dim_fhv_trips.sql`, compute the [timestamp_diff](https://cloud.google.com/bigquery/docs/reference/standard-sql/timestamp_functions#timestamp_diff) in seconds between dropoff_datetime and pickup_datetime - we'll call it `trip_duration` for this exercise
-3. Compute the **continous** `p90` of `trip_duration` partitioning by year, month, pickup_location_id, and dropoff_location_id
+3. Compute the **continuous** `p90` of `trip_duration` partitioning by year, month, pickup_location_id, and dropoff_location_id
 
 For the Trips that **respectively** started from `Newark Airport`, `SoHo`, and `Yorkville East`, in November 2019, what are **dropoff_zones** with the 2nd longest p90 trip_duration ?
 
