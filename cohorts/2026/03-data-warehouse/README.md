@@ -50,7 +50,7 @@
 
 # Homework
 
-* [2026 Homework](../cohorts/2026/03-data-warehouse/homework.md)
+* [2026 Homework](homework.md)
 
 
 # Community notes
