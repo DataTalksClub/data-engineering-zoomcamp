@@ -27,6 +27,7 @@ Here are some datasets that you could use for the project:
 * [Open Food Facts](https://world.openfoodfacts.org/data) - A collaborative database of food products from around the world. Excellent for practicing complex JSON/CSV parsing, data cleaning, and building analytical dashboards with Spark.
 * [Binance Public Data](https://github.com/binance/binance-public-data) - Historical and real-time cryptocurrency trade data. Perfect for building streaming pipelines using Kafka and Flink to analyze market trends.
 * [NOAA Global Surface Summary of the Day](https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily) - Massive weather dataset from over 9,000 stations. Ideal for practicing BigQuery partitioning, clustering, and heavy batch processing.
+* [Solana coin launchers, December 2026](https://huggingface.co/datasets/dextrading/solana-coin-launchers-2026-12) - 650 wallets and the 42,912 coins they launched in 30 days, with seconds to first sale and dollars in and out (CC BY 4.0). Two CSV files that join on the wallet, good for practising joins, window functions and very uneven data. In 18,443 coin rows the dollar amounts are unknown and written as 0, so filter those before summing.
 
 PRs with more datasets are welcome!
 
