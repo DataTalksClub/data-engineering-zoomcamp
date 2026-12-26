@@ -27,6 +27,7 @@ Here are some datasets that you could use for the project:
 * [Open Food Facts](https://world.openfoodfacts.org/data) - A collaborative database of food products from around the world. Excellent for practicing complex JSON/CSV parsing, data cleaning, and building analytical dashboards with Spark.
 * [Binance Public Data](https://github.com/binance/binance-public-data) - Historical and real-time cryptocurrency trade data. Perfect for building streaming pipelines using Kafka and Flink to analyze market trends.
 * [NOAA Global Surface Summary of the Day](https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily) - Massive weather dataset from over 9,000 stations. Ideal for practicing BigQuery partitioning, clustering, and heavy batch processing.
+* [SportScore API](https://sportscore.com/developers/) - Live scores, fixtures and results for football, basketball, tennis and cricket as JSON over REST, with no API key. League tables for football and basketball. Good for practicing API ingestion, incremental loads by competition and date, and polling live matches into a stream. About 10,000 requests per day per IP address, free with a visible "Powered by SportScore" link.
 
 PRs with more datasets are welcome!
 
