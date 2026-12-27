@@ -57,3 +57,25 @@ instructors:
   - name: Arsalan Noorafkan
     url: https://www.linkedin.com/in/arsalan0/
 weekly_commitment: Free. Plan for 10 to 15 hours a week during the cohort.
+syllabus:
+  - title: "Module 1: Building Data Pipelines"
+    slug: 01-python-sql-ingestion
+    summary: "Ingest 2026 NYC Taxi data locally with Python and DuckDB, write analytical SQL, load API sources, validate raw data, and manage reproducible environments with Git and uv."
+  - title: "Module 2: Workflow Orchestration"
+    slug: 02-workflow-orchestration
+    summary: "Build, schedule, retry, backfill, and debug local-first data workflows using an orchestrator of your choice."
+  - title: "Module 3: Warehouses and Lakehouses"
+    slug: 03-warehouses-lakehouses
+    summary: "Understand analytical storage architectures, query Parquet efficiently, manage object storage access and cost, and work with Iceberg tables, snapshots, and catalogs."
+  - title: "Module 4: Analytics Engineering"
+    slug: 04-analytics-engineering
+    summary: "Transform, model, test, and document local DuckDB analytical datasets with dbt Core, dimensional modeling, model contracts, and AI-assisted guardrails."
+  - title: "Module 5: AI Data Platform"
+    slug: 05-ai-data-platform
+    summary: "Build unified data pipelines with Bruin, track asset lineage, diagnose failures with AI agents, validate agent-proposed changes, and publish trusted data for AI consumers."
+  - title: "Module 6: Shipping and Operating Data Pipelines"
+    slug: 06-shipping-operating-pipelines
+    summary: "Package data pipelines in Docker, test changes in CI, deploy scheduled jobs, and monitor and recover from production failures."
+  - title: "Final Project"
+    project: project-attempt-1
+    summary: "Apply the course concepts in a real-world scenario and get feedback through peer review."
