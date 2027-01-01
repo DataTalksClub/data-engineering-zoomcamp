@@ -752,7 +752,7 @@ It means that the CSV file you're trying to load into BigQuery has a mismatch in
 
 ## Homework 
 
-See the [2026 cohort folder](../cohorts/2026/02-workflow-orchestration/homework.md)
+See the [2026 cohort folder](homework.md)
 
 ---
 
