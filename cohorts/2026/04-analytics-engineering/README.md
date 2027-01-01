@@ -1,6 +1,6 @@
 # Module 4: Analytics Engineering
 
-Goal: Transforming the data loaded in DWH into Analytical Views developing a [dbt project](taxi_rides_ny/README.md).
+Goal: Transforming the data loaded in DWH into Analytical Views developing a [dbt project](taxi_rides_ny).
 
 ### Prerequisites
 
@@ -89,7 +89,7 @@ The homework for this module focuses heavily on window functions and CTEs. If yo
 
 ## Homework
 
-* [2026 Homework](../cohorts/2026/04-analytics-engineering/homework.md)
+* [2026 Homework](homework.md)
 
 # Community notes
 

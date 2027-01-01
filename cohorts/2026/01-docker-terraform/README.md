@@ -54,7 +54,7 @@ We suggest watching videos in the same order as in this document.
 
 # Homework
 
-* [Homework](../cohorts/2026/01-docker-terraform/homework.md)
+* [Homework](homework.md)
 
 
 # Community notes

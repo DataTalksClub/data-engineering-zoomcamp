@@ -752,7 +752,7 @@ It means that the CSV file you're trying to load into BigQuery has a mismatch in
 
 ## Homework 
 
-See the [2026 cohort folder](../cohorts/2026/02-workflow-orchestration/homework.md)
+See the [2026 cohort folder](homework.md)
 
 ---
 
@@ -766,7 +766,7 @@ Did you take notes? You can share them by creating a PR to this file!
 
 # Previous Cohorts
 
-* 2022: [notes](../cohorts/2022/week_2_data_ingestion#community-notes) and [videos](../cohorts/2022/week_2_data_ingestion)
-* 2023: [notes](../cohorts/2023/week_2_workflow_orchestration#community-notes) and [videos](../cohorts/2023/week_2_workflow_orchestration)
-* 2024: [notes](../cohorts/2024/02-workflow-orchestration#community-notes) and [videos](../cohorts/2024/02-workflow-orchestration)
-* 2025: [notes](../cohorts/2025/02-workflow-orchestration/README.md#community-notes) and [videos](../cohorts/2025/02-workflow-orchestration)
+* 2022: [notes](../../2022/week_2_data_ingestion#community-notes) and [videos](../../2022/week_2_data_ingestion)
+* 2023: [notes](../../2023/week_2_workflow_orchestration#community-notes) and [videos](../../2023/week_2_workflow_orchestration)
+* 2024: [notes](../../2024/02-workflow-orchestration#community-notes) and [videos](../../2024/02-workflow-orchestration)
+* 2025: [notes](../../2025/02-workflow-orchestration/README.md#community-notes) and [videos](../../2025/02-workflow-orchestration)

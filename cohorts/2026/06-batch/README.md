@@ -101,7 +101,7 @@ Script to prepare the Dataset [download_data.sh](code/download_data.sh)
 
 # Homework
 
-* [2026 Homework](../cohorts/2026/06-batch/homework.md)
+* [2026 Homework](homework.md)
 
 
 # Community notes
