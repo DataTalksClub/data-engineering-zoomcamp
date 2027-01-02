@@ -7,7 +7,7 @@ next_url: 06-dbt-models.md
 # dbt Sources
 
 > 📄 Official docs: [Sources](https://docs.getdbt.com/docs/build/sources)
-> 📄 Best practices: [How we structure our dbt projects — Staging](https://docs.getdbt.com/best-practices/how-we-structure/03-staging)
+> 📄 Best practices: [How we structure our dbt projects — Staging](https://docs.getdbt.com/best-practices/how-we-structure/2-staging)
 
 This video is about telling dbt where your raw data actually lives. Sources are how dbt knows which tables to pull from before any transformation happens. Everything in this video takes place inside the `models/staging/` folder that we set up in 4.3.1.
 
