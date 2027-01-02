@@ -118,7 +118,7 @@ CLI commands for interacting with your Bruin project: `bruin run`, `bruin valida
 
 ## Resources
 
-- [Bruin Documentation](https://getbruin.com/docs)
+- [Bruin Documentation](https://getbruin.com/docs/bruin/)
 - [Bruin GitHub Repository](https://github.com/bruin-data/bruin)
 - [Bruin MCP (AI Integration)](https://getbruin.com/docs/bruin/getting-started/bruin-mcp)
 - [Bruin Cloud](https://getbruin.com/) — managed deployment and monitoring
